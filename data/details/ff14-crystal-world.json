@@ -32,7 +32,7 @@
     "https://vgtip.3loumao.org/zh-tw/article/ye-qing-jie-xi-shu-teng-xun.html",
     "https://news.qq.com/rain/a/20261118A0DAR700"
   ],
-  "data_as_of": "2026-11-26",
+  "data_as_of": "2026-11-30",
   "milestones": [
     {
       "event_date": "2025-06",
@@ -55,12 +55,12 @@
     {
       "platform": "TapTap",
       "score": 6.6,
-      "raw_score": null,
+      "raw_score": 6.6,
       "raw_scale": 10.0,
       "review_count": 2899,
-      "collected_at": "2026-11-27",
+      "collected_at": "2026-11-30",
       "source_url": "https://www.taptap.cn/app/732559",
-      "note": "TapTap 主站实测；好评率 49.2%（4-5 星评价占比）"
+      "note": "TapTap 官方 API 实时采集；好评率 49.2%（4-5 星评价占比）"
     }
   ],
   "revenues": [],

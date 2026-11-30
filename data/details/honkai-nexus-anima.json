@@ -33,7 +33,7 @@
     "https://news.18183.com/yxxw/202611/9082577.html",
     "https://www.139y.com/gl/6407859.html"
   ],
-  "data_as_of": "2026-11-27",
+  "data_as_of": "2026-11-30",
   "milestones": [
     {
       "event_date": "2025",
@@ -72,12 +72,12 @@
     {
       "platform": "TapTap",
       "score": 8.2,
-      "raw_score": null,
+      "raw_score": 8.2,
       "raw_scale": 10.0,
-      "review_count": 5213,
-      "collected_at": "2026-11-27",
+      "review_count": 5254,
+      "collected_at": "2026-11-30",
       "source_url": "https://www.taptap.cn/app/753921",
-      "note": "TapTap 主站实测；好评率 75.7%（4-5 星评价占比）"
+      "note": "TapTap 官方 API 实时采集；好评率 75.8%（4-5 星评价占比）"
     }
   ],
   "revenues": [],
@@ -240,6 +240,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-11-27"
+    "collected_at": "2026-11-30"
   }
 }

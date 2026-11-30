@@ -32,7 +32,7 @@
     "https://www.163.com/dy/article/LC1IAP0J0534P59R.html",
     "https://news.qq.com/rain/a/20261118A0DAR700"
   ],
-  "data_as_of": "2026-11-26",
+  "data_as_of": "2026-11-30",
   "milestones": [
     {
       "event_date": "2021-09-09",
@@ -71,12 +71,12 @@
     {
       "platform": "TapTap",
       "score": 5.6,
-      "raw_score": null,
+      "raw_score": 5.6,
       "raw_scale": 10.0,
-      "review_count": 41594,
-      "collected_at": "2026-11-27",
+      "review_count": 41619,
+      "collected_at": "2026-11-30",
       "source_url": "https://www.taptap.cn/app/177635",
-      "note": "TapTap 主站实测；好评率 35.4%（4-5 星评价占比）"
+      "note": "TapTap 官方 API 实时采集；好评率 35.4%（4-5 星评价占比）"
     }
   ],
   "revenues": [

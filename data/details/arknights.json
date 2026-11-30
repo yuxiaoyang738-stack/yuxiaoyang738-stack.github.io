@@ -32,7 +32,7 @@
     "https://www.taptap.cn/app/70253",
     "https://www.toutiao.com/article/7693031004549693979"
   ],
-  "data_as_of": "2026-11-27",
+  "data_as_of": "2026-11-30",
   "milestones": [
     {
       "event_date": "2017",
@@ -81,12 +81,12 @@
     {
       "platform": "TapTap",
       "score": 8.1,
-      "raw_score": null,
+      "raw_score": 8.1,
       "raw_scale": 10.0,
-      "review_count": 197426,
-      "collected_at": "2026-11-27",
+      "review_count": 197464,
+      "collected_at": "2026-11-30",
       "source_url": "https://www.taptap.cn/app/70253",
-      "note": "TapTap 主站实测；好评率 70.5%（4-5 星评价占比）"
+      "note": "TapTap 官方 API 实时采集；好评率 70.5%（4-5 星评价占比）"
     }
   ],
   "revenues": [
@@ -214,6 +214,14 @@
   ],
   "news": [
     {
+      "title": "《明日方舟》卫戍协议：规程协议前瞻，明年1月协议更新",
+      "url": "https://vgtip.3loumao.org/zh-tw/article/ming-ri-fang-zhou-wei-shu-xie-1.html",
+      "source": "VGTip",
+      "published_at": "2026-11-28",
+      "summary": "卫戍协议规程序列I周期公布，明年1月更新轮换内容",
+      "sort_order": 2
+    },
+    {
       "title": "明日方舟 2026「感谢庆典」SideStory「时间啊，向前！」开启",
       "url": "https://ak.hypergryph.com/",
       "source": "鹰角网络官方",
@@ -251,6 +259,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-11-27"
+    "collected_at": "2026-11-30"
   }
 }
