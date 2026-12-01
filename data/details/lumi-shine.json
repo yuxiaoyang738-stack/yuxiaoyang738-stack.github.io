@@ -32,7 +32,7 @@
     "https://shouyougame.top/news/bilibili-lumi-rpg-launch",
     "https://baike.baidu.com/item/闪耀吧!噜咪/67034071"
   ],
-  "data_as_of": "2026-11-30",
+  "data_as_of": "2026-12-01",
   "milestones": [
     {
       "event_date": "2025-12",
@@ -62,13 +62,13 @@
   "ratings": [
     {
       "platform": "TapTap",
-      "score": 7.3,
-      "raw_score": 7.3,
+      "score": 7.2,
+      "raw_score": 7.2,
       "raw_scale": 10.0,
-      "review_count": 5857,
-      "collected_at": "2026-11-30",
+      "review_count": 5558,
+      "collected_at": "2026-12-01",
       "source_url": "https://www.taptap.cn/app/784122",
-      "note": "TapTap 官方 API 实时采集；好评率 68.6%（4-5 星评价占比）"
+      "note": "TapTap 官方 API 实时采集；好评率 66.9%（4-5 星评价占比）"
     }
   ],
   "revenues": [],
@@ -195,10 +195,10 @@
     }
   ],
   "heat": {
-    "heat": 59.41,
+    "heat": 59.09,
     "rank": null,
     "breakdown": {
-      "rating_score": 67.69,
+      "rating_score": 66.37,
       "buzz_score": 43.4,
       "revenue_score": 52.0,
       "health_score": 70.0,
@@ -223,6 +223,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-11-30"
+    "collected_at": "2026-12-01"
   }
 }

@@ -32,7 +32,7 @@
     "https://www.taptap.cn/app/70253",
     "https://www.toutiao.com/article/7693031004549693979"
   ],
-  "data_as_of": "2026-11-30",
+  "data_as_of": "2026-12-01",
   "milestones": [
     {
       "event_date": "2017",
@@ -83,8 +83,8 @@
       "score": 8.1,
       "raw_score": 8.1,
       "raw_scale": 10.0,
-      "review_count": 197464,
-      "collected_at": "2026-11-30",
+      "review_count": 197484,
+      "collected_at": "2026-12-01",
       "source_url": "https://www.taptap.cn/app/70253",
       "note": "TapTap 官方 API 实时采集；好评率 70.5%（4-5 星评价占比）"
     }
@@ -214,6 +214,14 @@
   ],
   "news": [
     {
+      "title": "[明日方舟]12月02日06:00版本更新停机维护公告",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzExNjU1Mw==&mid=2247516667&idx=4&sn=bb6549b6388bba92fcaf07ef9ca1c583&chksm=f8fb69a3e5389fdb3a23cacda114a3d47e6f6e737df100e5bad4d72d39f104df2684ae63b004#rd",
+      "source": "明日方舟Arknights（微信公众号）",
+      "published_at": "2026-11-30",
+      "summary": "12月2日版本更新维护，新增限时活动",
+      "sort_order": 3
+    },
+    {
       "title": "《明日方舟》卫戍协议：规程协议前瞻，明年1月协议更新",
       "url": "https://vgtip.3loumao.org/zh-tw/article/ming-ri-fang-zhou-wei-shu-xie-1.html",
       "source": "VGTip",
@@ -259,6 +267,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-11-30"
+    "collected_at": "2026-12-01"
   }
 }

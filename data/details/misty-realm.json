@@ -32,7 +32,7 @@
     "https://c.mffb.com.cn/a/459156.html",
     "https://www.toutiao.com/a7707461510326518335"
   ],
-  "data_as_of": "2026-11-30",
+  "data_as_of": "2026-12-01",
   "milestones": [
     {
       "event_date": "2023-11",
@@ -58,7 +58,7 @@
       "raw_score": 6.3,
       "raw_scale": 10.0,
       "review_count": 3932,
-      "collected_at": "2026-11-30",
+      "collected_at": "2026-12-01",
       "source_url": "https://www.taptap.cn/app/219629",
       "note": "TapTap 官方 API 实时采集；好评率 41.2%（4-5 星评价占比）"
     }
