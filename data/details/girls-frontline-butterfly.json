@@ -65,7 +65,7 @@
       "score": 8.4,
       "raw_score": 8.4,
       "raw_scale": 10.0,
-      "review_count": 357,
+      "review_count": 358,
       "collected_at": "2026-12-02",
       "source_url": "https://www.taptap.cn/app/851753",
       "note": "TapTap 官方 API 实时采集；好评率 74.9%（4-5 星评价占比）"
@@ -182,7 +182,7 @@
       "health_score": 70.0,
       "momentum_score": 55.0,
       "scale_metric": "reviews",
-      "scale_value": 357,
+      "scale_value": 358,
       "scale_label": "平台评价数（规模代理）",
       "annual_revenue": null,
       "chart_rank": null,

@@ -495,6 +495,32 @@
       "avg_rating": 7.54
     },
     {
+      "id": 270,
+      "slug": "qijie-mengtan",
+      "name": "七界梦谭",
+      "name_en": "Seven Realms Dream Tale",
+      "cover_url": "/assets/covers/qijie-mengtan.svg",
+      "cover_color": "#5a4a7a",
+      "tagline": "东方仙诡开放世界MMO · 万物皆可化形",
+      "genre": "MMORPG,开放世界,东方仙诡,国风修仙,角色扮演",
+      "developer": "飞光阁工作室（上海晴幻网络科技有限公司）",
+      "publisher_cn": "紫龙游戏（上海拾异信息科技运营）",
+      "status": "upcoming",
+      "launch_date": "2026-12-31",
+      "launch_date_precision": "day",
+      "reservation": 14000000,
+      "downloads": null,
+      "downloads_scope": "full",
+      "downloads_note": null,
+      "mau": null,
+      "chart_rank": null,
+      "chart_rank_note": null,
+      "revenue_total": "尚未上线，无收入数据",
+      "heat": 60.54,
+      "heat_rank": 20,
+      "avg_rating": null
+    },
+    {
       "id": 229,
       "slug": "luoke-kingdom-world",
       "name": "洛克王国：世界",
@@ -517,8 +543,34 @@
       "chart_rank_note": "iOS 中国区游戏畅销榜 #88（较 11-20 跌 27 名；11-05 S5 开服曾达游戏榜 #6 / 总榜 #16）。QuestMobile 2026-06 移动端 MAU 1248.9 万（5 月为 1748.2 万）；腾讯 2026 Q2 财报披露其为移动游戏平均日活第 5、总收入第 8。累计用户破 3000 万（开服 9 天，官方口径为累计用户）。",
       "revenue_total": "iOS 端 3.24–4.27 约 4100 万美元（约 2.79 亿元）；首月全平台预估 6–8 亿元",
       "heat": 60.23,
-      "heat_rank": 20,
+      "heat_rank": 21,
       "avg_rating": 7.25
+    },
+    {
+      "id": 269,
+      "slug": "wuliuqi-shadow-clash",
+      "name": "伍六七：暗影交锋",
+      "name_en": "Scissor Seven: Shadow Clash",
+      "cover_url": "/assets/covers/wuliuqi-shadow-clash.svg",
+      "cover_color": "#c75b3a",
+      "tagline": "啊哈娱乐自研 · 2D像素无厘头冒险RPG",
+      "genre": "动作角色扮演,横版格斗,像素风,模拟经营,漫改",
+      "developer": "啊吉游（上海）科技有限公司（啊哈娱乐自研）",
+      "publisher_cn": "啊哈娱乐（上海文艺音像电子出版社出版）",
+      "status": "upcoming",
+      "launch_date": "2026-12-09",
+      "launch_date_precision": "day",
+      "reservation": 10000000,
+      "downloads": null,
+      "downloads_scope": "full",
+      "downloads_note": null,
+      "mau": null,
+      "chart_rank": null,
+      "chart_rank_note": null,
+      "revenue_total": "尚未上线，无收入数据",
+      "heat": 59.54,
+      "heat_rank": 22,
+      "avg_rating": null
     },
     {
       "id": 246,
@@ -543,7 +595,7 @@
       "chart_rank_note": null,
       "revenue_total": "尚未上线，无收入数据",
       "heat": 58.29,
-      "heat_rank": 21,
+      "heat_rank": 23,
       "avg_rating": 8.74
     },
     {
@@ -569,7 +621,7 @@
       "chart_rank_note": null,
       "revenue_total": "未披露全平台流水",
       "heat": 57.99,
-      "heat_rank": 22,
+      "heat_rank": 24,
       "avg_rating": 7.28
     },
     {
@@ -595,7 +647,7 @@
       "chart_rank_note": null,
       "revenue_total": "尚未上线，无收入数据",
       "heat": 57.86,
-      "heat_rank": 23,
+      "heat_rank": 25,
       "avg_rating": 8.72
     },
     {
@@ -621,7 +673,7 @@
       "chart_rank_note": "iOS 中国区游戏畅销榜未进入 TOP100（百名开外）。2026-03 停服 66 天后复服；2026-07 全球移动端收入不足 5000 美元，11 月中旬七麦口径全周为 0；发行制作人木木 2026-06 离职。2024 年国内新增用户破 1000 万、海外近 300 万，全年收入破 10 亿。",
       "revenue_total": "2024 年营收超 10 亿元",
       "heat": 57.85,
-      "heat_rank": 24,
+      "heat_rank": 26,
       "avg_rating": 7.0
     },
     {
@@ -647,7 +699,7 @@
       "chart_rank_note": "iOS 中国区游戏畅销榜未进入 TOP100（百名开外），历史最高仅 #24。官方未公布全平台累计下载量；开服期披露全渠道预约破 5000 万、DAU 峰值破千万，此后无官方 MAU/DAU 披露。2026-11 实际月留存已跌破 5%。",
       "revenue_total": "首月全平台预估流水 15–20 亿元（券商估算）；iOS 畅销榜最高第 24 位",
       "heat": 56.91,
-      "heat_rank": 25,
+      "heat_rank": 27,
       "avg_rating": 5.67
     },
     {
@@ -673,7 +725,7 @@
       "chart_rank_note": null,
       "revenue_total": "未披露全平台流水",
       "heat": 56.09,
-      "heat_rank": 26,
+      "heat_rank": 28,
       "avg_rating": 6.78
     },
     {
@@ -699,7 +751,7 @@
       "chart_rank_note": null,
       "revenue_total": "尚未上线，无收入数据",
       "heat": 54.99,
-      "heat_rank": 27,
+      "heat_rank": 29,
       "avg_rating": 7.82
     },
     {
@@ -725,7 +777,7 @@
       "chart_rank_note": "iOS 中国区游戏畅销榜未进入 TOP100（百名开外）。2026-11 iPhone 端日收入仅 3000 多美元、未入总榜；首年流水预测已由 30 亿级别下调至 10–20 亿；7 月新游首月流水榜 TOP5 首月预估均不足 1 亿。官方未公布当前 DAU/MAU。",
       "revenue_total": "光大证券预测首年流水约 50 亿元",
       "heat": 54.34,
-      "heat_rank": 28,
+      "heat_rank": 30,
       "avg_rating": 6.0
     },
     {
@@ -751,7 +803,7 @@
       "chart_rank_note": null,
       "revenue_total": "iOS 畅销榜最高约第 22 位",
       "heat": 54.19,
-      "heat_rank": 29,
+      "heat_rank": 31,
       "avg_rating": 6.08
     },
     {
@@ -1067,19 +1119,19 @@
       "avg_rating": 6.58
     }
   ],
-  "total": 41,
+  "total": 43,
   "stats": {
-    "total_games": 41,
+    "total_games": 43,
     "released": 21,
-    "upcoming": 8,
+    "upcoming": 10,
     "terminated": 12,
-    "with_revenue": 41,
+    "with_revenue": 43,
     "max_reservation": 48000000,
     "max_downloads": 210000000,
     "max_scale": 210000000,
     "max_scale_label": "全平台下载量",
     "max_scale_game": "火影忍者手游",
-    "avg_heat": 63.05,
-    "last_updated": "2026-12-02 08:45:17"
+    "avg_heat": 62.85,
+    "last_updated": "2026-12-02 09:03:32"
   }
 }
