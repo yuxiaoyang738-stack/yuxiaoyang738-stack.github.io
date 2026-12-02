@@ -4,7 +4,7 @@
   "name": "伍六七：暗影交锋",
   "name_en": "Scissor Seven: Shadow Clash",
   "alias": null,
-  "cover_url": "/assets/covers/wuliuqi-shadow-clash.svg",
+  "cover_url": "/assets/covers/wuliuqi-shadow-clash.jpg",
   "cover_color": "#c75b3a",
   "tagline": "啊哈娱乐自研 · 2D像素无厘头冒险RPG",
   "genre": "动作角色扮演,横版格斗,像素风,模拟经营,漫改",
@@ -36,16 +36,44 @@
   ],
   "data_as_of": "2026-12-02",
   "milestones": [],
-  "ratings": [],
+  "ratings": [
+    {
+      "platform": "TapTap",
+      "score": 9.2,
+      "raw_score": 9.2,
+      "raw_scale": 10.0,
+      "review_count": 11016,
+      "collected_at": "2026-12-02",
+      "source_url": "https://www.taptap.cn/app/730107",
+      "note": "TapTap 官方 API 实时采集；好评率 90.7%（4-5 星评价占比）"
+    }
+  ],
   "revenues": [],
   "player_reviews": [],
-  "news": [],
+  "news": [
+    {
+      "title": "《伍六七：暗影交锋》12月9日公测，800万预约豪礼全解锁",
+      "url": "https://m.tech.china.com/digi/dongman/2026/1124/1983415.html",
+      "source": "中华网科技",
+      "published_at": "2026-11-24",
+      "summary": "五档预约里程碑奖励全解锁，登录送面具·梅花十三，7天送魔刀千刃·伍六七",
+      "sort_order": 2
+    },
+    {
+      "title": "啊哈娱乐官方自研《伍六七：暗影交锋》定档12月9日",
+      "url": "https://news.ynet.com/2026/11/19/4062996t70.html",
+      "source": "北青网",
+      "published_at": "2026-11-19",
+      "summary": "官宣定档12月9日，全平台预约突破1000万，TapTap评分9.2，官网/TapTap/iOS同步预约",
+      "sort_order": 1
+    }
+  ],
   "heat": {
-    "heat": 59.54,
+    "heat": 66.49,
     "rank": null,
     "breakdown": {
-      "rating_score": 55.0,
-      "buzz_score": 53.4,
+      "rating_score": 87.04,
+      "buzz_score": 50.58,
       "revenue_score": 51.88,
       "health_score": 70.0,
       "momentum_score": 88.0,

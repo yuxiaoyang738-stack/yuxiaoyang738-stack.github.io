@@ -4,7 +4,7 @@
   "name": "七界梦谭",
   "name_en": "Seven Realms Dream Tale",
   "alias": "代号：界",
-  "cover_url": "/assets/covers/qijie-mengtan.svg",
+  "cover_url": "/assets/covers/qijie-mengtan.jpg",
   "cover_color": "#5a4a7a",
   "tagline": "东方仙诡开放世界MMO · 万物皆可化形",
   "genre": "MMORPG,开放世界,东方仙诡,国风修仙,角色扮演",
@@ -36,16 +36,44 @@
   ],
   "data_as_of": "2026-12-02",
   "milestones": [],
-  "ratings": [],
+  "ratings": [
+    {
+      "platform": "TapTap",
+      "score": 9.1,
+      "raw_score": 9.1,
+      "raw_scale": 10.0,
+      "review_count": 4120,
+      "collected_at": "2026-12-02",
+      "source_url": "https://www.taptap.cn/app/611414",
+      "note": "TapTap 官方 API 实时采集；好评率 87.7%（4-5 星评价占比）"
+    }
+  ],
   "revenues": [],
   "player_reviews": [],
-  "news": [],
+  "news": [
+    {
+      "title": "七界梦谭｜仙诡之约 四测将于12月开启！",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkyOTk5MjU1NQ==&mid=2247485621&idx=1&sn=5194cc4ead427964ba0a5eefb3af58c0&chksm=c333de535b42e48dac01340b3f1733bc91608f543b929d5b789c61a257516254b903af50f7db#rd",
+      "source": "七界梦谭天机阁",
+      "published_at": "2026-11-25",
+      "summary": "四测定档12月，NPC建模优化，PC端四测与移动端测试时间待官方公布",
+      "sort_order": 2
+    },
+    {
+      "title": "优化大问答！广州共研会速报来袭！",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzk1NzUwOTMzNA==&mid=2247488161&idx=1&sn=07ef15e8506d8cec3ec73ebf3e9c7bb8&chksm=c2b0fec93447d59f0f52eb002b49f8af1e2f56655fb245743e073c7a3aacc81190718a1698b7#rd",
+      "source": "七界梦谭（官方公众号）",
+      "published_at": "2026-11-22",
+      "summary": "官方回应降肝减负、洗炼保底、化形定向捕捉、删除空气墙等优化，承诺加速推进四测",
+      "sort_order": 1
+    }
+  ],
   "heat": {
-    "heat": 60.54,
+    "heat": 67.12,
     "rank": null,
     "breakdown": {
-      "rating_score": 55.0,
-      "buzz_score": 56.52,
+      "rating_score": 86.28,
+      "buzz_score": 52.97,
       "revenue_score": 52.69,
       "health_score": 70.0,
       "momentum_score": 88.0,
