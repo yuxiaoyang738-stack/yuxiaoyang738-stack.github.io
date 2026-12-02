@@ -32,7 +32,7 @@
     "https://www.taptap.cn/app/234493",
     "https://zzz.hoyoverse.com/"
   ],
-  "data_as_of": "2026-12-01",
+  "data_as_of": "2026-12-02",
   "milestones": [
     {
       "event_date": "2022-05",
@@ -91,8 +91,8 @@
       "score": 6.8,
       "raw_score": 6.8,
       "raw_scale": 10.0,
-      "review_count": 115091,
-      "collected_at": "2026-12-01",
+      "review_count": 115246,
+      "collected_at": "2026-12-02",
       "source_url": "https://www.taptap.cn/app/234493",
       "note": "TapTap 官方 API 实时采集；好评率 50.3%（4-5 星评价占比）"
     }
@@ -222,12 +222,36 @@
   ],
   "news": [
     {
+      "title": "《绝区零》3.4“长日终尽”12月2日上线，“挽昼”登场并联动星穹铁道",
+      "url": "https://news.17173.com/content/12022026/131444602.shtml",
+      "source": "17173游戏网",
+      "published_at": "2026-12-02",
+      "summary": "3.4版本上线，首位结使代理人挽昼登场，登录免费领联动S级知更鸟",
+      "sort_order": 4
+    },
+    {
+      "title": "绝区零3.4版本更新内容：新角色挽昼、知更鸟、卡芙卡上线",
+      "url": "https://m.ali213.net/news/261202/226747.html",
+      "source": "游侠网",
+      "published_at": "2026-12-02",
+      "summary": "3.4版本更新公告，含三位S级代理人、音擎邦布与主线剧情",
+      "sort_order": 5
+    },
+    {
       "title": "《绝区零》挽昼出圈了：评论区都在喊妈妈，先抽还是先领免费？",
       "url": "https://post.smzdm.com/p/a26qe7dn",
       "source": "什么值得买",
       "published_at": "2026-12-01",
       "summary": "挽昼出圈，3.4版本12月2日上线并送知更鸟",
       "sort_order": 3
+    },
+    {
+      "title": "绝区零知更鸟联动时间：3.4版本12月2日开启，登录免费领取",
+      "url": "https://app.ali213.net/gl/1830975.html",
+      "source": "游侠网",
+      "published_at": "2026-12-01",
+      "summary": "联动随3.4版本12月2日开启，知更鸟免费领，卡芙卡2027年1月1日入池",
+      "sort_order": 6
     },
     {
       "title": "《绝区零》塞西莉亚官宣进池：风系支援五星角色，她能拐谁、几时能抽",
@@ -259,7 +283,7 @@
     "rank": null,
     "breakdown": {
       "rating_score": 57.78,
-      "buzz_score": 68.98,
+      "buzz_score": 68.99,
       "revenue_score": 61.73,
       "health_score": 83.53,
       "momentum_score": 66.0,
@@ -283,6 +307,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-12-01"
+    "collected_at": "2026-12-02"
   }
 }

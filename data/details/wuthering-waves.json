@@ -32,7 +32,7 @@
     "https://www.taptap.cn/app/234280",
     "https://wutheringwaves.kurogames.com/"
   ],
-  "data_as_of": "2026-12-01",
+  "data_as_of": "2026-12-02",
   "milestones": [
     {
       "event_date": "2022-05",
@@ -83,8 +83,8 @@
       "score": 7.1,
       "raw_score": 7.1,
       "raw_scale": 10.0,
-      "review_count": 157412,
-      "collected_at": "2026-12-01",
+      "review_count": 157422,
+      "collected_at": "2026-12-02",
       "source_url": "https://www.taptap.cn/app/234280",
       "note": "TapTap 官方 API 实时采集；好评率 52.0%（4-5 星评价占比）"
     }
@@ -214,6 +214,14 @@
   ],
   "news": [
     {
+      "title": "鸣潮3.8第二期卡池12月3日开启，漾漾穗穗日雪三连复刻",
+      "url": "https://www.18183.com/gonglue/202612/9222061.html",
+      "source": "18183游戏网",
+      "published_at": "2026-12-02",
+      "summary": "3.8第二期12月3日至21日为复刻卡池，无新五星，4.0预计12月22日上线",
+      "sort_order": 2
+    },
+    {
       "title": "鸣潮 3.8 版本「旧梦凋零的百合」上线",
       "url": "https://www.taptap.cn/moment/870012407806692722",
       "source": "TapTap 快讯",
@@ -251,6 +259,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-12-01"
+    "collected_at": "2026-12-02"
   }
 }

@@ -34,7 +34,7 @@
     "https://news.17173.com/content/10302026/113441097.shtml",
     "https://petitplanet.wiki/Petit_Planet"
   ],
-  "data_as_of": "2026-12-01",
+  "data_as_of": "2026-12-02",
   "milestones": [
     {
       "event_date": "2024-07-22",
@@ -107,10 +107,10 @@
       "score": 8.3,
       "raw_score": 8.3,
       "raw_scale": 10.0,
-      "review_count": 2352,
-      "collected_at": "2026-12-01",
+      "review_count": 2445,
+      "collected_at": "2026-12-02",
       "source_url": "https://www.taptap.cn/app/776320",
-      "note": "TapTap 官方 API 实时采集；好评率 74.2%（4-5 星评价占比）"
+      "note": "TapTap 官方 API 实时采集；好评率 74.3%（4-5 星评价占比）"
     }
   ],
   "revenues": [],
@@ -228,6 +228,22 @@
   ],
   "news": [
     {
+      "title": "《星布谷地》预下载配置一览 三端互通与开服时间说明",
+      "url": "https://www.18183.com/gonglue/202612/9222017.html",
+      "source": "18183游戏网",
+      "published_at": "2026-12-02",
+      "summary": "预下载已开启，12月4日9点开服，PC/iOS/Android三端数据互通",
+      "sort_order": 9
+    },
+    {
+      "title": "米哈游《星布谷地》开放预下载，12月4日全球上线",
+      "url": "https://cn.technode.com/post/2026-12-02/hoyoverse-petit-planet-december-4-launch",
+      "source": "动点科技",
+      "published_at": "2026-12-02",
+      "summary": "Windows/Android/iOS三端12月4日9点同步上线，国际版设四个服务器",
+      "sort_order": 10
+    },
+    {
       "title": "《星布谷地》在PC、iOS和Android开放预下载，12月4日全球同步上线",
       "url": "https://www.3dmgame.com/news/202612/3961778.html",
       "source": "3DM游戏网",
@@ -250,6 +266,14 @@
       "published_at": "2026-12-01",
       "summary": "制作人解读慢生活理念与只卖外观商业化",
       "sort_order": 8
+    },
+    {
+      "title": "米哈游首款生活模拟游戏《星布谷地》开启预下载：三端数据互通、兼容鸿蒙",
+      "url": "https://gs.ifeng.com/c/8yWO5TdVPXL",
+      "source": "凤凰网",
+      "published_at": "2026-12-01",
+      "summary": "12月1日开启预下载，12月4日开服，公布三端配置要求与鸿蒙兼容",
+      "sort_order": 11
     },
     {
       "title": "星布谷地距公测六天，官宣超多优化！星球可改名，月卡季卡奖励升级",
@@ -321,6 +345,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-12-01"
+    "collected_at": "2026-12-02"
   }
 }

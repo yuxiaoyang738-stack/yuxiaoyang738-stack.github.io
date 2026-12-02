@@ -32,7 +32,7 @@
     "https://baike.baidu.com/item/Project%20Snow/58506282",
     "https://www.nfnews.com/content/732GvVJG6W.html"
   ],
-  "data_as_of": "2026-12-01",
+  "data_as_of": "2026-12-02",
   "milestones": [
     {
       "event_date": "2022-03-10",
@@ -76,7 +76,7 @@
       "raw_score": 7.8,
       "raw_scale": 10.0,
       "review_count": 45479,
-      "collected_at": "2026-12-01",
+      "collected_at": "2026-12-02",
       "source_url": "https://www.taptap.cn/app/222089",
       "note": "TapTap 官方 API 实时采集；好评率 63.7%（4-5 星评价占比）"
     }
@@ -233,6 +233,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-12-01"
+    "collected_at": "2026-12-02"
   }
 }
