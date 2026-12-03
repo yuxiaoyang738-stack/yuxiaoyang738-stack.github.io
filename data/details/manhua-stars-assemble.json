@@ -1,0 +1,221 @@
+{
+  "id": 272,
+  "slug": "manhua-stars-assemble",
+  "name": "漫画群星：大集结",
+  "name_en": null,
+  "alias": null,
+  "cover_url": "/assets/covers/manhua-stars-assemble.jpg",
+  "cover_color": "#d99a2b",
+  "tagline": "集英社Jump九大IP正版授权 · 3V3全明星快节奏乱斗",
+  "genre": "MOBA,动作,休闲竞技,漫改,二次元",
+  "developer": "上海蛙扑网络技术有限公司",
+  "publisher_cn": "Five Cross（中国发行）",
+  "publisher_global": null,
+  "platform": "iOS,Android",
+  "engine": null,
+  "status": "upcoming",
+  "launch_date": "2026-12-31",
+  "launch_date_precision": "day",
+  "reservation": null,
+  "downloads": null,
+  "downloads_scope": "full",
+  "downloads_note": "TapTap 预约 46 万、关注 54 万（2026-12-03 TapTap 页面）；全平台预约量未披露。",
+  "mau": null,
+  "chart_rank": null,
+  "chart_peak_rank": null,
+  "chart_rank_note": null,
+  "revenue_total": "尚未上线，无收入数据",
+  "revenue_note": "尚未上线。全平台预约未披露。",
+  "description": "《漫画群星：大集结》是由集英社《周刊少年Jump》正版授权、Five Cross 中国发行、上海蛙扑网络技术开发的快节奏休闲对战手游。游戏汇聚《龙珠》《航海王》《全职猎人》《火影忍者》《BLEACH 境界》《鬼灭之刃》《咒术回战》《不死不幸》《物理魔法使马修》九大 IP，孙悟空、路飞、鸣人、炭治郎等 32 位人气角色跨番同台竞技，1:1 还原空岛、短册街、武道会等经典场景。核心为 3V3 极速对战，单局约 3 分钟，另设积分争夺、1v1 武道会、单人乱斗等多种模式。游戏于 2026 年 10 月 30 日官宣 12 月公测、11 月 23 日定档 12 月 31 日，公测当天还将加入五条悟、露琪亚等 3 位新角色。",
+  "official_site": null,
+  "source_urls": [
+    "https://www.taptap.cn/app/358933",
+    "https://www.taptap.cn/moment/872498926194786894",
+    "https://news.17173.com/content/11232026/135601298.shtml",
+    "https://www.toutiao.com/a7714517213213950473"
+  ],
+  "data_as_of": "2026-12-03",
+  "milestones": [
+    {
+      "event_date": "2026-10-30",
+      "date_precision": "day",
+      "category": "定档",
+      "title": "官宣 12 月公测",
+      "detail": "TapTap 官方动态宣布游戏定档 12 月公测，预约通道开启，预约礼包公测首发当天通过 TapTap 站内信发放。",
+      "sort_order": 1
+    },
+    {
+      "event_date": "2026-11-23",
+      "date_precision": "day",
+      "category": "定档",
+      "title": "公测定档 12 月 31 日",
+      "detail": "官方正式宣布公测定档 12 月 31 日（12 月 30 日 10:00 开启预下载），17173 等游戏媒体专文报道。",
+      "sort_order": 2
+    },
+    {
+      "event_date": "2026-12-31",
+      "date_precision": "day",
+      "category": "上线",
+      "title": "全平台公测上线",
+      "detail": "定档 2026 年 12 月 31 日全平台公测；公测当天将加入五条悟、露琪亚等 3 位新角色。",
+      "sort_order": 3
+    }
+  ],
+  "ratings": [
+    {
+      "platform": "TapTap",
+      "score": 7.8,
+      "raw_score": 7.8,
+      "raw_scale": 10.0,
+      "review_count": 975,
+      "collected_at": "2026-12-03",
+      "source_url": "https://www.taptap.cn/app/358933",
+      "note": "TapTap 官方 API 实时采集；好评率 68.6%（4-5 星评价占比）"
+    }
+  ],
+  "revenues": [],
+  "player_reviews": [
+    {
+      "sentiment": "negative",
+      "score": 2,
+      "content": "之前加速器里面下载玩过国际服代号：Jump原版5V5版本，先说客观感受，当时测试手感、特效完成度很低非常粗糙体验感很差，英雄强度断层严重，部分角色强度超标对局体验很差。最近刷到TapTap终测招募的消息本来挺期待，结果得知国服直接改成偏向荒野乱斗和奇葩乱斗家的3V3乱斗模式，说实话挺费解失望的。荒野乱斗这套玩法在国内市场一直不温不火，生命周期短板很明显。其实完全可以沿用国际服5V5框架，把重心放在优化手感特效、修整英雄平衡上，依托Jump众多高人气IP，做成王者类型的5V5MOBA才是大部分玩家所期待的。很多官方调研可能总觉得MOBA上手难度太高留不住人，3V3上手成本确实更低，但实际上并不是这样，王者入门门槛也并不高，只是上限很深，兵线、资源、支援运营这些内容，才是游戏长期保持新鲜感的核心。不少王者荣耀同类型玩家本身就是动漫受众，稍微熟悉机制就能上手。荒野乱斗我也玩过，对局节奏快但是玩法深度不足，模式单一，热度褪去之后很容易腻。3V3对局人数太少，这么多知名动漫角色，小规模对战缺少大规模团战拉扯的快感，长线运营很难稳住玩家留存。市面上英雄联盟手游、曙光英雄、决胜巅峰、决战平安京、300大作战、漫威超级战争，这么多5V5产品已经验证过赛道可行性。另外IP类游戏有个通病一定要重视，火影忍者、航海王壮志雄心、热血航线这些作品，无一例外都有版本强势英雄碾压对局的问题，平衡把控是重中之重。",
+      "author": "tan轨迹",
+      "ups": 16,
+      "created_at": "2026-08-11",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/49987274",
+      "weight": 13.01
+    },
+    {
+      "sentiment": "negative",
+      "score": 2,
+      "content": "在另一个平行宇宙JUMP游戏官方狠下心：优化提高游戏画质角色特效做出属于自己游戏特色的地图SV5峡谷（群星战场）：分主题区块!上路是海贼王风车村风格、中路木叶风格、下路鬼灭山林，野区龙珠遗迹。场景里有很多彩蛋：街边招牌、漫画里的小道具，静态场景细节丰富，远景做景深虚化，不会杂乱抢角色的风头。防御塔、水晶也是对应IP风格。\n3V3竞技场：场景简洁干净，元素少、对比度高，方便你看清对手位置和技能范围，适合快节奏对战。\n删掉局外影响局内的觉醒、天赋修复手感BUG、重新设计英雄平衡、把二段跳的地图机制打磨成熟，保留5V5推塔核心：定位变成二次元IP向第二梯队MOBA」 它不会取代王者荣耀（王者的社交绑定太强），但稳稳吃下一块别人抢不走的蛋糕：同时喜欢JUMP动漫+MOBA的玩家。 很多王者玩家会“两边双修”：平时和现实朋友打王者，想玩动漫角色的时候来这里打JUMPSVS保留老内测最吸引人的动作特色，改掉当年所有致命硬伤；同时保留现在已经做好的3v3乱斗，两边互不替代，玩家自选玩法\n但玩家圈子会分成两派\n5V5党：觉得这才是群星集结该有的样子，\n有对线、打野、守家翻盘，热血有深度；\n轻量玩家：嫌5V5时间长、压力大、要配合更喜欢现在2-3分钟一把的3v3。\n可是，这才是JUMP：群星集结原本该有的样子啊，算了自欺欺人罢了，兄弟们，当个乐看就行",
+      "author": "防风邶",
+      "ups": 7,
+      "created_at": "2026-10-26",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/50889538",
+      "weight": 6.8
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "纯勾史，两测玩家，上一测也玩了，上一测还行，要不这一测也不会玩，很难说上一次到底为什么觉得还行，上一测没开放充值，手册什么的点击即领，各种礼包啥的，但你要说福利多多，其实也没有，尤其是这一测各种充值开放了，说实话，一个小游戏谁氪啊，各种付费还不低呢，而且也不平衡，上一测一户就是爹，这一测还是，咋说呢，0氪资源有限，所有资源选个爹系就能玩，赢面更大，要是没玩过，选了个自己的xp。。要是选到个弱的，可以说这个号就毁了，你就打吧，我这一测就是玩了个虎杖悠仁（新角色我寻思尝尝鲜），一坨勾史，现在没资源养其他角色，这一次测试甚至可以做到赢7输3，上一测基本是赢9输1，我觉得给它打这么多字都有点浪费时间，自己体验一下吧，我现在甚至很难讲出它有什么优点。",
+      "author": "咕咕嘎嘎",
+      "ups": 4,
+      "created_at": "2026-08-21",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/50124934",
+      "weight": 5.17
+    },
+    {
+      "sentiment": "negative",
+      "score": 2,
+      "content": "买了永久会员支持一下这些ip，但是玩的时候发现养成太多了，你们既然在问卷里写了荒野乱斗，那肯定以荒野乱斗做对比，我900多小时的荒野乱斗负责任的说，如果一个类似荒野乱斗的游戏养成这么麻烦到的话，我肯定依然选择荒野乱斗，现在游戏太多了，大家都在做减法，越麻烦越让人不想玩",
+      "author": "0.0",
+      "ups": 3,
+      "created_at": "2026-08-22",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/50162168",
+      "weight": 4.14
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "说实话，拿到这么多版权，竟然会想到拿来做这种跨番 moba 游戏，肉眼可见的廉价画风，为什么就不能出一个像死神 VS 火影或者 jump 大乱斗之类的格斗游戏呢",
+      "author": "User385612884",
+      "ups": 1,
+      "created_at": "2026-10-05",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/50641757",
+      "weight": 2.3
+    },
+    {
+      "sentiment": "positive",
+      "score": 5,
+      "content": "游戏建议：\n乱斗地图略微大一些，稍微给一些发育空间。\n可以加入一些可使用道具，例如可以回血的，中亚沙漏，闪现，甚至是破坏墙体的道具。\n3V3模式我个人认为已经较为成熟。\n5v5模式，现在的技能组已经不太适合做MOBA，另外再设计一套技能组，后期维护很麻烦 ，得不偿失。不如直接做两款游戏。个人认为，可以借鉴守望或者漫威先锋的模式，运车，占点之类的。同样是无装备竞技，但是相对应的5V5攻防比例要调整，要把5V5所有人的血量属性相对提升，不然秒来秒去，比较无聊。另外如果考虑5V5的策略多变性，需要多加入一些坦克和奶妈角色。\n个人认为目前的技能组设计的相对较为出色，轻量游戏国内市场不低。荒野乱斗相对不符合国人审美。MOBA游戏大部分玩家已经审美疲劳，目前的模式还是比较好的。\n另外搜打撤模式确实可以考虑加入，但是如果考虑到各个模式对于玩家的分流导致排队慢，建议把大乱斗和搜打撤模式放一块成立一个生存模式排位赛。\n角色养成方面，希望培养不要太氪金。皮肤和战令都可以氪。希望贵游能够越来越好。",
+      "author": "陈一元",
+      "ups": 202,
+      "created_at": "2025-08-13",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/46030756",
+      "weight": 94.9
+    },
+    {
+      "sentiment": "positive",
+      "score": 5,
+      "content": "为了降低上手门槛那你删除装备系统就好了啊，改什么玩法呢，moba玩法我都嫌技能太少不还原，你这一改玩法，技能还更少了，那你这IP还有啥意义\n总结：还是建议改为5v5的moba玩法，去除装备系统，改为《宝可梦大集结》类似的局内技能成长，这样也可以还原更多技能并且还大幅降低了上手门槛，总之希望游戏越来越好，早日把moba模式改回来，至于这次内测的模式可以在正式版里作为娱乐模式返场",
+      "author": "莫奈",
+      "ups": 138,
+      "created_at": "2025-08-04",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/45923493",
+      "weight": 87.92
+    },
+    {
+      "sentiment": "positive",
+      "score": 5,
+      "content": "特效至少动一点吧，而且做的是不同时期，改个技能会更好吧？现在的技能组太单调，容易玩腻🙁",
+      "author": "野晒",
+      "ups": 81,
+      "created_at": "2025-08-14",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/46040772",
+      "weight": 51.86
+    },
+    {
+      "sentiment": "positive",
+      "score": 5,
+      "content": "之前玩过，确实是ip向玩家的福利，不过我是这么想的，游戏公司应该做下去，现在市面上lol王者也好，玩着玩着疲惫感会比较强烈，确实需要一个相对来说能让人轻松休闲的峡谷游戏让我不用计较输赢的爽几个小时[表情_吃瓜][表情_吃瓜][表情_吃瓜]",
+      "author": "Gao JD",
+      "ups": 57,
+      "created_at": "2026-03-05",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/48002769",
+      "weight": 50.02
+    },
+    {
+      "sentiment": "positive",
+      "score": 5,
+      "content": "3V3快节奏不就是荒野乱斗吗（不是），我记得之前不是叫JUMP:群星集结吗，现在这个名字不好听，我还是觉得做成5V5比较好，国内更好接受一些，还有听说有局外养成，那不就更是荒野乱斗了吗（星辉妙具）（不是），这里面热度最低的应该是《不死不幸》吧，不过真的挺好看的",
+      "author": "偏执狂",
+      "ups": 38,
+      "created_at": "2026-08-20",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/50099276",
+      "weight": 40.37
+    }
+  ],
+  "news": [],
+  "heat": {
+    "heat": 60.14,
+    "rank": null,
+    "breakdown": {
+      "rating_score": 73.76,
+      "buzz_score": 42.45,
+      "revenue_score": 47.48,
+      "health_score": 70.0,
+      "momentum_score": 88.0,
+      "scale_metric": "reviews",
+      "scale_value": 975,
+      "scale_label": "平台评价数（规模代理）",
+      "annual_revenue": null,
+      "chart_rank": null,
+      "chart_peak_rank": null,
+      "chart_score": 60.0,
+      "chart_label": null,
+      "keep_ratio": null,
+      "retention_score": 62.0,
+      "rating_drop": null,
+      "event_penalty": 0.0,
+      "weights": {
+        "rating": 0.24,
+        "buzz": 0.26,
+        "revenue": 0.24,
+        "health": 0.16,
+        "momentum": 0.1
+      }
+    },
+    "collected_at": "2026-12-03"
+  }
+}

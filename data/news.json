@@ -1,12 +1,38 @@
 {
   "items": [
     {
+      "title": "《星布谷地》制作人发起「Somewhere Else」插画交流，邀牧场物语、泰拉瑞亚、Cartoon Saloon共绘理想世界",
+      "url": "https://www.3dmgame.com/news/202612/3961970.html",
+      "source": "3DM游戏网",
+      "published_at": "2026-12-03",
+      "summary": "星布谷地制作人CiCi邀请《牧场物语》《泰拉瑞亚》团队与奥斯卡提名动画工作室Cartoon Saloon进行插画交流，游戏12月4日正式上线",
+      "sort_order": 13,
+      "game_id": 232,
+      "game_slug": "petit-planet",
+      "game_name": "星布谷地",
+      "game_cover_url": "/assets/covers/petit-planet.jpg",
+      "game_cover_color": "#5a9e8f"
+    },
+    {
       "title": "鸣潮3.8第二期卡池12月3日开启，漾漾穗穗日雪三连复刻",
       "url": "https://www.18183.com/gonglue/202612/9222061.html",
       "source": "18183游戏网",
       "published_at": "2026-12-02",
       "summary": "3.8第二期12月3日至21日为复刻卡池，无新五星，4.0预计12月22日上线",
       "sort_order": 2,
+      "game_id": 251,
+      "game_slug": "wuthering-waves",
+      "game_name": "鸣潮",
+      "game_cover_url": "/assets/covers/wuthering-waves.jpg",
+      "game_cover_color": "#4a3f6b"
+    },
+    {
+      "title": "鸣潮4.0前瞻直播定档12月11日，版本预计12月22日前后上线",
+      "url": "https://www.18183.com/gonglue/202612/9222062.html",
+      "source": "18183手游网",
+      "published_at": "2026-12-02",
+      "summary": "鸣潮4.0前瞻直播定档12月11日，3.8第二期卡池12月21日关闭后无缝衔接新版本，网传前瞻兑换码均为编造",
+      "sort_order": 3,
       "game_id": 251,
       "game_slug": "wuthering-waves",
       "game_name": "鸣潮",
@@ -92,43 +118,17 @@
       "game_cover_color": "#3a5f4a"
     },
     {
-      "title": "异人之下游戏「终局测试」12月2日更新公告",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzkwMDc0NTA3MA==&mid=2247501341&idx=3&sn=09832e43210692115d23b374c8fd528e&chksm=c1933ec9016de9d2cb3438bf74936bf1b584b29ba583b35277efca8738a2b6c9caaf4aa1ede9#rd",
-      "source": "异人之下游戏（微信公众号）",
+      "title": "《恋与深空》12月3日停服更新：沈星回「不朽者的眠歌」日卡3.0限时UP，星影守望免费送四星",
+      "url": "https://news.17173.com/content/12022026/233748271.shtml",
+      "source": "17173游戏新闻",
       "published_at": "2026-12-02",
-      "summary": "12月2日更新，新异人诸葛萌12月3日限时上架，游戏定档12月17日公测",
+      "summary": "恋与深空12月3日维护后开启沈星回日卡3.0「不朽者的眠歌」限时许愿，12月17日截止；星影守望活动免费送四星思念与500钻石",
       "sort_order": 6,
-      "game_id": 234,
-      "game_slug": "the-outcast",
-      "game_name": "异人之下",
-      "game_cover_url": "/assets/covers/the-outcast.jpg",
-      "game_cover_color": "#8c3a3a"
-    },
-    {
-      "title": "异环1.5版本即刻落槌模式：10个竞拍手综合实力排行榜",
-      "url": "https://news.qq.com/rain/a/20261202A08KN900",
-      "source": "腾讯新闻",
-      "published_at": "2026-12-02",
-      "summary": "1.5版本即刻落槌玩法竞拍手强度盘点，曳尔沐、黑羽位居前列",
-      "sort_order": 7,
-      "game_id": 230,
-      "game_slug": "neverness-to-everness",
-      "game_name": "异环",
-      "game_cover_url": "/assets/covers/nte.jpg",
-      "game_cover_color": "#4a3f8f"
-    },
-    {
-      "title": "终末地十二月大事件：白送满潜的、放立绘的和没官宣的",
-      "url": "https://post.smzdm.com/p/az8zmxdp",
-      "source": "什么值得买",
-      "published_at": "2026-12-02",
-      "summary": "梳理12月活动：五星米米诺免费满潜，2.0前瞻放出九位角色立绘",
-      "sort_order": 8,
-      "game_id": 228,
-      "game_slug": "endfield",
-      "game_name": "明日方舟：终末地",
-      "game_cover_url": "/assets/covers/endfield.jpg",
-      "game_cover_color": "#1f6f8b"
+      "game_id": 254,
+      "game_slug": "love-and-deepspace",
+      "game_name": "恋与深空",
+      "game_cover_url": "/assets/covers/love-and-deepspace.jpg",
+      "game_cover_color": "#8a4a6b"
     }
   ],
   "total": 10

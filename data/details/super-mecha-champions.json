@@ -31,7 +31,7 @@
   "source_urls": [
     "https://vgover.com/news/234569"
   ],
-  "data_as_of": "2026-12-02",
+  "data_as_of": "2026-12-03",
   "milestones": [
     {
       "event_date": "2020",
@@ -56,25 +56,14 @@
       "score": 7.7,
       "raw_score": 7.7,
       "raw_scale": 10.0,
-      "review_count": 13585,
-      "collected_at": "2026-12-02",
+      "review_count": 13587,
+      "collected_at": "2026-12-03",
       "source_url": "https://www.taptap.cn/app/79661",
       "note": "TapTap 官方 API 实时采集；好评率 67.7%（4-5 星评价占比）"
     }
   ],
   "revenues": [],
   "player_reviews": [
-    {
-      "sentiment": "negative",
-      "score": 1,
-      "content": "一如既往的吃相，真是熟悉的味道。几年了，手游画质还在原地踏步。不给你们五星都不行，分期五次。毫无革新（这画质别说没有革新了，简直退步了好几年），割菜成瘾。缝合＋氪金=🐷\n“预告片仅供参考”哈哈哈哈哈，真的，这几分钟预告片可比游戏做的好太太太多了，不出意外，预告片应该是外包的吧。哈哈哈哈哈哈哈哈哈哈哈\n“——”此处省略一万字，都是脏话",
-      "author": "歌歌不入",
-      "ups": 90,
-      "created_at": "2021-01-21",
-      "source": "TapTap",
-      "source_url": "https://www.taptap.cn/review/23049305",
-      "weight": 36.63
-    },
     {
       "sentiment": "negative",
       "score": 2,
@@ -85,17 +74,6 @@
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/37414015",
       "weight": 31.24
-    },
-    {
-      "sentiment": "negative",
-      "score": 1,
-      "content": "一般。玩了三天，只能说一般\n作为一个大厂诞生出来的游戏，其并不具备一款好游戏所拥有的一些基本特质，再者就是这款游戏19年早就有测试了，我是实在搞不懂这游戏中途跳票了一次然后就拿出这么个品质给我，玩法固然是好的，创意也确实不错，但是时间已经给了你们很足很足了，能不能打磨好了再拿出来，网易现在是个什么成分懂得都懂好吧，可能看着2077噱头有了就开始啦？别优化也去学吧，90帧开不起我是真的没想到的，不过好在这个游戏不充钱也还是能玩😓",
-      "author": "D.royal",
-      "ups": 74,
-      "created_at": "2021-01-24",
-      "source": "TapTap",
-      "source_url": "https://www.taptap.cn/review/23106471",
-      "weight": 30.19
     },
     {
       "sentiment": "negative",
@@ -118,6 +96,39 @@
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/25966278",
       "weight": 17.55
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "创意是个好创意，游戏本身制作也算中规中矩。奈何运水平实在太差。简单说主打竞技类题材的游戏，又是靠不同角色特性为卖点的游戏，不应该把氪点放在获取角色机甲上。而是皮肤彩蛋等不影响游戏平衡的地方，王者荣耀就是这方面运营的好例子。不然大家玩了半天，不氪金手里只有系统送的一两个机甲，谁坚持的下去？玩儿都不玩儿了，谁还会氪金？获取机甲和角色至少要提供双通道，能肝能氪有的选也行啊。",
+      "author": "胖虎",
+      "ups": 21,
+      "created_at": "2022-02-26",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/29674802",
+      "weight": 8.85
+    },
+    {
+      "sentiment": "negative",
+      "score": 2,
+      "content": "平心而论希望越大失望越大吧……之前看内测视频感觉哇奥！国产高达！热血游戏流畅！画面还行！各种高期待………\n今天开服感觉确实有点惨不忍睹……这个画面这个游戏流畅度…这个建模…让我仿佛回到了十几年前那种劣质网游的感觉。哎………我看看后期这游戏还有救没有。如果优化游戏模式啥的有所改观。我会支持。\n最初感觉这游戏看内测视频就感觉卡卡卡卡卡变身！冲击！爆炸！热血！觉醒！\n现在感觉……哎……",
+      "author": "咱是果果酱鸭",
+      "ups": 2,
+      "created_at": "2021-01-21",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/23058492",
+      "weight": 1.21
+    },
+    {
+      "sentiment": "positive",
+      "score": 5,
+      "content": "开头：欢迎各位驾驶员参加SMC联赛！请问你的名字是？\n结尾：各位驾驶员SMC联赛已经结束，请有序退场，回到现实，希望你们多年以后还能记得这座城和陪伴你们多年的机甲\n天火，巡林客，脉冲星，极光，电幻先知，末日三重奏，火流星，厄远光束，火狐，仙女座，热钢，云雀，亚瑟，北境骑士，晨歌，千飓，JOJO，巡游者，盖亚，不知火，兰斯洛特，黄昏，丧钟，天幕，中子星，不周风，玉兔，苍狼，焦糖重炮，飓风，审判之眼，渡鸦，阿卡夏，雪境幻影，哀鸣之刃，弗拉明戈，星云\n希望还能见面老伙计们，但是真的要再见了老伙计们！！",
+      "author": "12",
+      "ups": 227,
+      "created_at": "2026-01-04",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/47367125",
+      "weight": 196.65
     },
     {
       "sentiment": "positive",
@@ -162,17 +173,6 @@
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/34371069",
       "weight": 83.89
-    },
-    {
-      "sentiment": "positive",
-      "score": 5,
-      "content": "我玩这个游戏一开始只是奔着他机甲的名头去的，但是后来不知不觉就慢慢喜欢上了这个游戏，流畅的打击感和二次元的画风也让我无比喜欢，亚瑟仙女座不知火等等都让我喜欢不已。可惜这个游戏从我的生活中消失了，我再也不能玩这个游戏了，有喜欢有遗憾有不舍有祝愿",
-      "author": ".。",
-      "ups": 97,
-      "created_at": "2025-11-13",
-      "source": "TapTap",
-      "source_url": "https://www.taptap.cn/review/46905152",
-      "weight": 61.98
     }
   ],
   "news": [
