@@ -1,6 +1,6 @@
 {
-  "total_games": 45,
-  "released": 21,
+  "total_games": 46,
+  "released": 22,
   "upcoming": 12,
   "terminated": 12,
   "with_revenue": 45,
@@ -9,6 +9,6 @@
   "max_scale": 210000000,
   "max_scale_label": "全平台下载量",
   "max_scale_game": "火影忍者手游",
-  "avg_heat": 63.15,
-  "last_updated": "2026-12-03 02:28:41"
+  "avg_heat": 63.04,
+  "last_updated": "2026-12-04 02:33:31"
 }

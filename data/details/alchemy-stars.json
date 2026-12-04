@@ -32,7 +32,7 @@
     "https://baike.sogou.com/v206758272.htm",
     "https://c.mffb.com.cn/a/459156.html"
   ],
-  "data_as_of": "2026-12-03",
+  "data_as_of": "2026-12-04",
   "milestones": [
     {
       "event_date": "2021-06",
@@ -73,8 +73,8 @@
       "score": 7.3,
       "raw_score": 7.3,
       "raw_scale": 10.0,
-      "review_count": 5164,
-      "collected_at": "2026-12-03",
+      "review_count": 5163,
+      "collected_at": "2026-12-04",
       "source_url": "https://www.taptap.cn/app/226247",
       "note": "TapTap 官方 API 实时采集；好评率 57.8%（4-5 星评价占比）"
     }
@@ -91,17 +91,6 @@
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/36301535",
       "weight": 18.15
-    },
-    {
-      "sentiment": "negative",
-      "score": 2,
-      "content": "💃🏻立绘建模：\n大厂的不会差，毕竟靠这个赚钱\n🧝🏻‍♀️角色人设：\n就那样，老套路了\n💰肝氪度：\n小氪中肝就能玩\n🎛️数值合理性：\n啧啧，不好说\n🎮可玩性：\n连线玩法还不错，就是感觉不像副游，要练度，还得肝肝。后面得要各种升级材料，个人感觉挺缺的。商城除了礼包还是礼包。能靠平时资源获取的就那么点。\n🌃画面音乐：\n挺好\n✍🏻建议：\nbug有，及时修\n🔖运营服务：\n别作死就行\n白夜极歪！本来觉得可以相信藤子的良心的，结果发现是个笑话",
-      "author": "绘星若梦",
-      "ups": 32,
-      "created_at": "2023-08-06",
-      "source": "TapTap",
-      "source_url": "https://www.taptap.cn/review/37071526",
-      "weight": 13.28
     },
     {
       "sentiment": "negative",
@@ -135,6 +124,17 @@
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/43154598",
       "weight": 2.01
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "为什么有人要喷抽卡，福利，平衡不才是重点吗？\n本人重氪\n主要的队：各属性满配纯色队一支（好感，突破，等级，武器，武器等级，新出的武器进阶，有几个满命）二队：纯色满突等级接近满级。\n不是，哥们？属性克制，爆发一套就只能勉强打死活动你的小怪呗！有的活动打一套还能打boss百分之十几的血，有的活动就打1%呗，结果boss还给自己上20%血的盾，你也真是看得起我。想下回来继续 亦屎 好家伙，还不让吃了！",
+      "author": "一米五七之人",
+      "ups": 2,
+      "created_at": "2025-07-15",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/45657991",
+      "weight": 1.9
     },
     {
       "sentiment": "positive",

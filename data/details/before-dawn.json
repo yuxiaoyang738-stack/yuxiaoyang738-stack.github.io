@@ -1,0 +1,220 @@
+{
+  "id": 273,
+  "slug": "before-dawn",
+  "name": "破晓之前",
+  "name_en": null,
+  "alias": null,
+  "cover_url": "/assets/covers/before-dawn.jpg",
+  "cover_color": "#d4789c",
+  "tagline": "时空穿越乙女互动养成 · 跨越平行世界的救赎之旅",
+  "genre": "乙女,剧情,卡牌,女性向",
+  "developer": "杭州薄荷兔信息技术有限公司",
+  "publisher_cn": "杭州猫步网络科技有限公司",
+  "publisher_global": null,
+  "platform": "Android",
+  "engine": null,
+  "status": "upcoming",
+  "launch_date": "2026-12-31",
+  "launch_date_precision": "day",
+  "reservation": null,
+  "downloads": null,
+  "downloads_scope": "full",
+  "downloads_note": "应用宝 12-31 首发预约 3030 人（2026-12-04 页面）；TapTap 评分 5.9、264 条评价。TapTap 显示档期为 26 年 Q4。",
+  "mau": null,
+  "chart_rank": null,
+  "chart_peak_rank": null,
+  "chart_rank_note": null,
+  "revenue_total": null,
+  "revenue_note": "尚未上线。",
+  "description": "《破晓之前》是杭州薄荷兔工作室开发的时空穿越题材乙女互动养成手游。玩家化身跨越时空的净化者，穿梭于万千平行世界，救赎被困在宿命悲剧中的四位男主角：资本掌舵人傅沉砚、顶流苏景弦、竹马墨年、天才教授严尘。游戏采用 Live2D 动态卡牌与全语音演绎，剧情前期虐心后期反转，主打双向奔赴的情感体验；战斗为放置自动推进的羁绊卡牌玩法，卡牌分金木水火土五行属性。官方明确「禁女主党」、不细化主控形象以保留代入感。历经 2026 年 5 月「心遇测试」与 8 月「重塑测试」两轮测试，定档 2026 年 12 月 31 日上线。",
+  "official_site": null,
+  "source_urls": [
+    "https://www.taptap.com/app/835638",
+    "https://sj.qq.com/appdetail/com.tencent.tmgp.danvzhu",
+    "http://www.gamelook.com.cn/2026/12/607724"
+  ],
+  "data_as_of": "2026-12-04",
+  "milestones": [
+    {
+      "event_date": "2026-05-21",
+      "date_precision": "day",
+      "category": "测试",
+      "title": "「心遇测试」首轮测试开启",
+      "detail": "TapTap 官方社区预约下载参与，不限号删档测试，仅安卓平台。",
+      "sort_order": 0
+    },
+    {
+      "event_date": "2026-08-28",
+      "date_precision": "day",
+      "category": "测试",
+      "title": "「重塑测试」二次测试开启，正式定名《破晓之前》",
+      "detail": "测试时间 8 月 28 日至 9 月 4 日，完成全部可攻略男主与主线 NPC 的语音录制实装，官方同期将游戏名由《代号：破晓》更改为正式名。",
+      "sort_order": 1
+    },
+    {
+      "event_date": "2026-12-31",
+      "date_precision": "day",
+      "category": "定档",
+      "title": "官宣定档 12 月 31 日上线",
+      "detail": "应用宝页面显示 2026 年 12 月 31 日首发（腾讯应用宝渠道包 com.tencent.tmgp.danvzhu）；GameLook 12 月新游专稿确认档期。",
+      "sort_order": 2
+    }
+  ],
+  "ratings": [
+    {
+      "platform": "TapTap",
+      "score": 6.0,
+      "raw_score": 6.0,
+      "raw_scale": 10.0,
+      "review_count": 271,
+      "collected_at": "2026-12-04",
+      "source_url": "https://www.taptap.cn/app/835638",
+      "note": "TapTap 官方 API 实时采集；好评率 41.0%（4-5 星评价占比）"
+    }
+  ],
+  "revenues": [],
+  "player_reviews": [
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "这几个男主融脸融了这么多个其他乙游角色大家心里都清楚 AI味都冲出屏幕了大姐姐😂能不能自己努力一下",
+      "author": "风又落",
+      "ups": 69,
+      "created_at": "2026-06-27",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/49273362",
+      "weight": 72.45
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "大女主就要吃ai啊，笑死我了。\n嗯嗯，大女主加油，只要这个标签能吸引一个群体来玩，来消费，又有什么不能做的呢？\n大女主受众总不能是真傻吧？难说。\n你们还真吃这盘餐啊，那很饿了，在标签之前还是先关注下质量吧，如果你们只是打社区战争借题发挥，当我没说，好好当别人的乐子吧。",
+      "author": "洛水青嫦",
+      "ups": 24,
+      "created_at": "2026-05-21",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/48735657",
+      "weight": 21.56
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "我真不行了这AI味也太严重了吧我去。。而且貌似看到了好几个乙游的影子哦。。要做就好好做光靠ai有啥意思😅 这谁会玩。",
+      "author": "相机定格心跳",
+      "ups": 17,
+      "created_at": "2026-06-18",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/49066831",
+      "weight": 18.63
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "我不行了孩子们，这立绘不是融了几家ai搞出来的我吃大分",
+      "author": "青江w",
+      "ups": 20,
+      "created_at": "2026-05-31",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/48891611",
+      "weight": 15.75
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "我们海螺肉还没死呢，你就抄吧，拿别人的卡面融AI你很骄傲吗？",
+      "author": "夜逢君",
+      "ups": 16,
+      "created_at": "2026-04-30",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/48538730",
+      "weight": 12.75
+    },
+    {
+      "sentiment": "positive",
+      "score": 5,
+      "content": "看到这个禁止女主党，我就水灵灵的准备入坑了",
+      "author": "江洐",
+      "ups": 8,
+      "created_at": "2026-05-03",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/48580580",
+      "weight": 6.75
+    },
+    {
+      "sentiment": "positive",
+      "score": 4,
+      "content": "画风还可以！但我总觉得这些男主有点眼熟！",
+      "author": "沈棠",
+      "ups": 6,
+      "created_at": "2026-05-01",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/48561048",
+      "weight": 5.25
+    },
+    {
+      "sentiment": "positive",
+      "score": 4,
+      "content": "二编（玩了一会儿的建议）：\n1.卡面不要AI，哪怕画面不够精致，但是不准要AI，立绘以及卡面风格，不要有任何AI参与，禁止AI参与任何画面立绘的绘画，必须要花钱约卡面画面\n2.每一章节后可以跟一段总结概括的剧情，这样那些喜欢跳过剧情的人，也能看到大概剧情，不会因为其他的黑这个游戏的帖子人云亦云\n3.玩法很简单单一，来一点小游戏，增加玩家粘度\n4.页面排版可以，页面排版简单，点进去就能知道什么是什么这个可以夸奖。\n5.文案也不准用AI\n6.官方明确禁腐禁女主党这点很好，继续保持\n7.剧情必须是女员工写的剧情，不要男员工，这是女性向游戏\n8.\n待补充....",
+      "author": "嗨棉baby",
+      "ups": 4,
+      "created_at": "2026-08-28",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/50242776",
+      "weight": 5.17
+    },
+    {
+      "sentiment": "positive",
+      "score": 5,
+      "content": "喜欢剧情游戏 能不能和世外对打一下",
+      "author": "Julyue",
+      "ups": 3,
+      "created_at": "2026-04-21",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/48431712",
+      "weight": 3.0
+    },
+    {
+      "sentiment": "positive",
+      "score": 5,
+      "content": "看到乙女游戏就预约了，到时看好不好玩，继续关注，加油哦！",
+      "author": "吉星花鲤",
+      "ups": 3,
+      "created_at": "2026-04-05",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/48261937",
+      "weight": 3.0
+    }
+  ],
+  "news": [],
+  "heat": {
+    "heat": 55.43,
+    "rank": null,
+    "breakdown": {
+      "rating_score": 54.15,
+      "buzz_score": 42.45,
+      "revenue_score": 47.48,
+      "health_score": 70.0,
+      "momentum_score": 88.0,
+      "scale_metric": "reviews",
+      "scale_value": 271,
+      "scale_label": "平台评价数（规模代理）",
+      "annual_revenue": null,
+      "chart_rank": null,
+      "chart_peak_rank": null,
+      "chart_score": 60.0,
+      "chart_label": null,
+      "keep_ratio": null,
+      "retention_score": 62.0,
+      "rating_drop": null,
+      "event_penalty": 0.0,
+      "weights": {
+        "rating": 0.24,
+        "buzz": 0.26,
+        "revenue": 0.24,
+        "health": 0.16,
+        "momentum": 0.1
+      }
+    },
+    "collected_at": "2026-12-04"
+  }
+}
