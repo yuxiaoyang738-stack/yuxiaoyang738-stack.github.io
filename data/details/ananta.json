@@ -33,7 +33,7 @@
     "https://www.7z3.com/topic/Gt2ZDxnbGi8",
     "https://news.17173.com/content/09232026/101045662.shtml"
   ],
-  "data_as_of": "2026-12-04",
+  "data_as_of": "2026-12-05",
   "milestones": [
     {
       "event_date": "2023-08-24",
@@ -74,8 +74,8 @@
       "score": 8.5,
       "raw_score": 8.5,
       "raw_scale": 10.0,
-      "review_count": 9434,
-      "collected_at": "2026-12-04",
+      "review_count": 9438,
+      "collected_at": "2026-12-05",
       "source_url": "https://www.taptap.cn/app/383874",
       "note": "TapTap 官方 API 实时采集；好评率 77.3%（4-5 星评价占比）"
     }
@@ -106,17 +106,6 @@
     },
     {
       "sentiment": "negative",
-      "score": 2,
-      "content": "网易做游戏都是高开低走\n比如蛋仔，超自然…\n发布后热的度过后有很大可能不温不火\n比如《异环》等等多个都市游戏\n市场竞争力也会变得很大\n我虽然是《异环》玩家\n但也希望网易做认真点吧\n也是有一点希望的\n[表情_微笑][表情_微笑][表情_微笑]",
-      "author": "get up",
-      "ups": 1,
-      "created_at": "2026-09-12",
-      "source": "TapTap",
-      "source_url": "https://www.taptap.cn/review/50395007",
-      "weight": 2.3
-    },
-    {
-      "sentiment": "negative",
       "score": 1,
       "content": "二编：收回前言，现在看起来是拉完了，不会玩了。\n某些hgb非要在别人评论下面叫是有多寂寞，爱到深处就去自己蹭蹭。",
       "author": "彡玖想要玩游戏",
@@ -136,6 +125,17 @@
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/50749120",
       "weight": 7.0
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "这游戏太棒了，2023年预约到现在还没上线，估计到过年27年1月给咱来个大棍母。对这神人游戏不报期待了，并且还是网易的，更不报希望了",
+      "author": "熊大",
+      "ups": 5,
+      "created_at": "2026-10-06",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/50644347",
+      "weight": 6.9
     },
     {
       "sentiment": "positive",
@@ -164,11 +164,11 @@
       "score": 5,
       "content": "就有三点期待\n1. 剧情别搞那种尬的抠脚趾的剧情，最起码能让人有看下去的动力。\n2.游戏玩法不是越多越好，是在于细节和趣味性。\n3.开放都市题材，做就做的够开放，其次任务别一味的重复性任务来回跑，线性任务有助于后续更新也有助于剧情的梳理，分支爱咋做咋做呗",
       "author": "梦见微笑",
-      "ups": 276,
+      "ups": 277,
       "created_at": "2026-08-14",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/50033760",
-      "weight": 286.69
+      "weight": 287.73
     },
     {
       "sentiment": "positive",
@@ -248,6 +248,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   }
 }

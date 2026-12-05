@@ -24,33 +24,7 @@
       "revenue_total": "2026-09 移动端约 5023 万美元（约 3.6 亿元，Sensor Tower）",
       "heat": 74.98,
       "heat_rank": 1,
-      "avg_rating": 7.45
-    },
-    {
-      "id": 232,
-      "slug": "petit-planet",
-      "name": "星布谷地",
-      "name_en": "Petit Planet",
-      "cover_url": "/assets/covers/petit-planet.jpg",
-      "cover_color": "#5a9e8f",
-      "tagline": "米哈游首款生活模拟，在星际田园种一颗自己的星球",
-      "genre": "二次元,生活模拟,星际田园,社交",
-      "developer": "上海米哈游璃月科技有限公司",
-      "publisher_cn": "米哈游",
-      "status": "released",
-      "launch_date": "2026-12-04",
-      "launch_date_precision": "day",
-      "reservation": 10000000,
-      "downloads": null,
-      "downloads_scope": "full",
-      "downloads_note": null,
-      "mau": null,
-      "chart_rank": 1,
-      "chart_rank_note": "2026-12-04 连续4天霸榜中国大陆iOS游戏免费榜TOP1，日韩等6国iOS免费榜第一；预下载阶段登顶多国免费榜（腾讯新闻12-04）",
-      "revenue_total": "尚未上线，无收入数据",
-      "heat": 72.72,
-      "heat_rank": 2,
-      "avg_rating": 8.26
+      "avg_rating": 7.5
     },
     {
       "id": 256,
@@ -75,7 +49,7 @@
       "chart_rank_note": "iOS 中国区游戏畅销榜 #65。官方累计下载量 2 亿（2017-02 官方口径，此后未更新）。2026-09 移动端月流水 1.1 亿元。",
       "revenue_total": "2026-09 移动端约 1.1 亿元（Sensor Tower）",
       "heat": 72.23,
-      "heat_rank": 3,
+      "heat_rank": 2,
       "avg_rating": 7.4
     },
     {
@@ -101,8 +75,34 @@
       "chart_rank_note": "iOS 中国区游戏畅销榜 #52（较 11-20 跌 30 名；11-20 时为 #22）。HoYoverse 官方新闻稿披露全平台下载破 1.5 亿（2026-04 口径，此前记录 3355 万为 TapTap 单渠道、已过时）。上线 23 个月移动端总收入破 20 亿美元。",
       "revenue_total": "2026-09 移动端约 3370 万美元（约 2.4 亿元，Sensor Tower）",
       "heat": 68.31,
+      "heat_rank": 3,
+      "avg_rating": 7.06
+    },
+    {
+      "id": 232,
+      "slug": "petit-planet",
+      "name": "星布谷地",
+      "name_en": "Petit Planet",
+      "cover_url": "/assets/covers/petit-planet.jpg",
+      "cover_color": "#5a9e8f",
+      "tagline": "米哈游首款生活模拟，在星际田园种一颗自己的星球",
+      "genre": "二次元,生活模拟,星际田园,社交",
+      "developer": "上海米哈游璃月科技有限公司",
+      "publisher_cn": "米哈游",
+      "status": "released",
+      "launch_date": "2026-12-04",
+      "launch_date_precision": "day",
+      "reservation": 10000000,
+      "downloads": null,
+      "downloads_scope": "full",
+      "downloads_note": null,
+      "mau": null,
+      "chart_rank": 1,
+      "chart_rank_note": "2026-12-04 连续4天霸榜中国大陆iOS游戏免费榜TOP1，日韩等6国iOS免费榜第一；预下载阶段登顶多国免费榜（腾讯新闻12-04）",
+      "revenue_total": "尚未上线，无收入数据",
+      "heat": 68.24,
       "heat_rank": 4,
-      "avg_rating": 7.01
+      "avg_rating": 7.99
     },
     {
       "id": 230,
@@ -126,9 +126,9 @@
       "chart_rank": 97,
       "chart_rank_note": "iOS 中国区游戏畅销榜 #97（新进榜，当前即峰值）。Google Play 累计安装量 710 万（单渠道口径，不作为规模指标）。",
       "revenue_total": "截至 2026-10-28 全球累计流水超 27 亿元（海外贡献高于国内）",
-      "heat": 68.16,
+      "heat": 68.17,
       "heat_rank": 5,
-      "avg_rating": 6.92
+      "avg_rating": 6.99
     },
     {
       "id": 228,
@@ -154,7 +154,7 @@
       "revenue_total": "首月全平台约 7.94 亿元；移动端首月约 4600 万美元（约 3.3 亿元，AppMagic）",
       "heat": 67.63,
       "heat_rank": 6,
-      "avg_rating": 5.56
+      "avg_rating": 5.64
     },
     {
       "id": 252,
@@ -180,7 +180,7 @@
       "revenue_total": "2026-09 移动端约 1250 万美元（约 0.9 亿元，Sensor Tower）",
       "heat": 67.38,
       "heat_rank": 7,
-      "avg_rating": 7.64
+      "avg_rating": 7.69
     },
     {
       "id": 234,
@@ -206,7 +206,7 @@
       "revenue_total": "尚未上线，无收入数据",
       "heat": 67.27,
       "heat_rank": 8,
-      "avg_rating": 8.03
+      "avg_rating": 8.0
     },
     {
       "id": 270,
@@ -284,7 +284,7 @@
       "revenue_total": "2026-09 移动端约 1150 万美元（约 0.8 亿元，Sensor Tower）",
       "heat": 66.7,
       "heat_rank": 11,
-      "avg_rating": 6.16
+      "avg_rating": 6.22
     },
     {
       "id": 269,
@@ -336,7 +336,7 @@
       "revenue_total": "2026-06 移动端约 3400 万美元（约 2.4 亿元，Sensor Tower）",
       "heat": 66.28,
       "heat_rank": 13,
-      "avg_rating": 6.79
+      "avg_rating": 6.82
     },
     {
       "id": 233,
@@ -414,7 +414,7 @@
       "revenue_total": "2026-09 移动端约 3575 万美元（约 2.5 亿元，Sensor Tower）",
       "heat": 64.91,
       "heat_rank": 16,
-      "avg_rating": 5.78
+      "avg_rating": 5.79
     },
     {
       "id": 238,
@@ -440,7 +440,7 @@
       "revenue_total": "尚未上线，无收入数据",
       "heat": 63.66,
       "heat_rank": 17,
-      "avg_rating": 8.29
+      "avg_rating": 8.27
     },
     {
       "id": 271,
@@ -490,9 +490,9 @@
       "chart_rank": null,
       "chart_rank_note": null,
       "revenue_total": "尚未上线，无收入数据",
-      "heat": 61.59,
+      "heat": 61.36,
       "heat_rank": 19,
-      "avg_rating": 8.64
+      "avg_rating": 8.6
     },
     {
       "id": 236,
@@ -516,9 +516,9 @@
       "chart_rank": 999,
       "chart_rank_note": "iOS 中国区游戏畅销榜未进入 TOP100（百名开外）。官方全球累计玩家超 1500 万、全球预约破 4000 万；Steam 月均在线从 9 月 103764 跌至 11 月 27842（-51.5%）；11 月 iPhone 周收入从 5500 美元降至 3335 美元。官方未公布累计下载量。",
       "revenue_total": "未披露全平台流水",
-      "heat": 61.07,
+      "heat": 61.08,
       "heat_rank": 20,
-      "avg_rating": 7.54
+      "avg_rating": 7.53
     },
     {
       "id": 254,
@@ -544,7 +544,7 @@
       "revenue_total": "2026-06 全球移动端约 3837 万美元（约 2.7 亿元，当月二游第一）",
       "heat": 60.91,
       "heat_rank": 21,
-      "avg_rating": 2.27
+      "avg_rating": 2.28
     },
     {
       "id": 237,
@@ -568,9 +568,61 @@
       "chart_rank": null,
       "chart_rank_note": null,
       "revenue_total": "全球累计流水超 10 亿元（截至 2026-08）",
-      "heat": 60.62,
+      "heat": 60.9,
       "heat_rank": 22,
-      "avg_rating": 7.59
+      "avg_rating": 7.61
+    },
+    {
+      "id": 274,
+      "slug": "xinghui-youqingtian",
+      "name": "星绘友晴天",
+      "name_en": null,
+      "cover_url": "/assets/covers/xinghui-youqingtian.jpg",
+      "cover_color": "#7BC8E8",
+      "tagline": "白天种种地，晚上开趴体！宇宙生活模拟与多人派对",
+      "genre": "生活模拟/派对社交/二次元",
+      "developer": "杭州网易雷火科技有限公司",
+      "publisher_cn": "网易游戏",
+      "status": "upcoming",
+      "launch_date": "2026-12-31",
+      "launch_date_precision": "day",
+      "reservation": 5000000,
+      "downloads": null,
+      "downloads_scope": "full",
+      "downloads_note": null,
+      "mau": null,
+      "chart_rank": null,
+      "chart_rank_note": null,
+      "revenue_total": null,
+      "heat": 60.76,
+      "heat_rank": 23,
+      "avg_rating": 7.4
+    },
+    {
+      "id": 266,
+      "slug": "tabikaeru-cn",
+      "name": "旅行青蛙·中国之旅",
+      "name_en": "Tabi Kaeru: China Journey",
+      "cover_url": "/assets/covers/tabikaeru.svg",
+      "cover_color": "#5a7a4a",
+      "tagline": "曾刷屏朋友圈的佛系放置手游，IP授权到期谢幕",
+      "genre": "二次元,放置,养成,休闲,治愈",
+      "developer": "Hit-Point（日本研发）/ 阿里灵犀互娱引入国内",
+      "publisher_cn": "灵犀互娱",
+      "status": "released",
+      "launch_date": "2018-01-01",
+      "launch_date_precision": "month",
+      "reservation": null,
+      "downloads": 7630000,
+      "downloads_scope": "full",
+      "downloads_note": null,
+      "mau": null,
+      "chart_rank": null,
+      "chart_rank_note": null,
+      "revenue_total": "约 95% 收入归属日版权方，国服团队收益空间有限",
+      "heat": 60.68,
+      "heat_rank": 24,
+      "avg_rating": 8.0
     },
     {
       "id": 229,
@@ -595,7 +647,7 @@
       "chart_rank_note": "iOS 中国区游戏畅销榜 #88（较 11-20 跌 27 名；11-05 S5 开服曾达游戏榜 #6 / 总榜 #16）。QuestMobile 2026-06 移动端 MAU 1248.9 万（5 月为 1748.2 万）；腾讯 2026 Q2 财报披露其为移动游戏平均日活第 5、总收入第 8。累计用户破 3000 万（开服 9 天，官方口径为累计用户）。",
       "revenue_total": "iOS 端 3.24–4.27 约 4100 万美元（约 2.79 亿元）；首月全平台预估 6–8 亿元",
       "heat": 60.23,
-      "heat_rank": 23,
+      "heat_rank": 25,
       "avg_rating": 7.25
     },
     {
@@ -621,7 +673,7 @@
       "chart_rank_note": null,
       "revenue_total": "尚未上线，无收入数据",
       "heat": 60.14,
-      "heat_rank": 24,
+      "heat_rank": 26,
       "avg_rating": 7.8
     },
     {
@@ -646,9 +698,9 @@
       "chart_rank": 27,
       "chart_rank_note": "iOS 中国区游戏畅销榜 #27（新进榜，当前即峰值）。官方全球预约破 3000 万（媒体口径 2500 万），公测首日 B 站装机约 85.8 万、登顶装机榜第 1；全平台累计下载量官方未披露（85.8 万为公测首日单日装机，非累计下载量）。TapTap 评分从公测初期 8.4 三天内回落至 6.5。",
       "revenue_total": "公测当日，暂无累计流水披露",
-      "heat": 58.36,
-      "heat_rank": 25,
-      "avg_rating": 6.21
+      "heat": 58.37,
+      "heat_rank": 27,
+      "avg_rating": 6.17
     },
     {
       "id": 241,
@@ -673,8 +725,8 @@
       "chart_rank_note": null,
       "revenue_total": "未披露全平台流水",
       "heat": 58.22,
-      "heat_rank": 26,
-      "avg_rating": 7.17
+      "heat_rank": 28,
+      "avg_rating": 7.14
     },
     {
       "id": 243,
@@ -699,8 +751,8 @@
       "chart_rank_note": null,
       "revenue_total": "尚未上线，无收入数据",
       "heat": 57.86,
-      "heat_rank": 27,
-      "avg_rating": 8.77
+      "heat_rank": 29,
+      "avg_rating": 8.79
     },
     {
       "id": 239,
@@ -725,8 +777,8 @@
       "chart_rank_note": "iOS 中国区游戏畅销榜未进入 TOP100（百名开外）。2026-03 停服 66 天后复服；2026-07 全球移动端收入不足 5000 美元，11 月中旬七麦口径全周为 0；发行制作人木木 2026-06 离职。2024 年国内新增用户破 1000 万、海外近 300 万，全年收入破 10 亿。",
       "revenue_total": "2024 年营收超 10 亿元",
       "heat": 57.85,
-      "heat_rank": 28,
-      "avg_rating": 7.2
+      "heat_rank": 30,
+      "avg_rating": 7.27
     },
     {
       "id": 235,
@@ -751,8 +803,8 @@
       "chart_rank_note": "iOS 中国区游戏畅销榜未进入 TOP100（百名开外），历史最高仅 #24。官方未公布全平台累计下载量；开服期披露全渠道预约破 5000 万、DAU 峰值破千万，此后无官方 MAU/DAU 披露。2026-11 实际月留存已跌破 5%。",
       "revenue_total": "首月全平台预估流水 15–20 亿元（券商估算）；iOS 畅销榜最高第 24 位",
       "heat": 56.91,
-      "heat_rank": 29,
-      "avg_rating": 5.7
+      "heat_rank": 31,
+      "avg_rating": 5.71
     },
     {
       "id": 240,
@@ -777,8 +829,8 @@
       "chart_rank_note": null,
       "revenue_total": "未披露全平台流水",
       "heat": 56.09,
-      "heat_rank": 30,
-      "avg_rating": 6.73
+      "heat_rank": 32,
+      "avg_rating": 6.71
     },
     {
       "id": 273,
@@ -803,7 +855,7 @@
       "chart_rank_note": null,
       "revenue_total": null,
       "heat": 55.43,
-      "heat_rank": 31,
+      "heat_rank": 33,
       "avg_rating": 6.0
     },
     {
@@ -829,8 +881,8 @@
       "chart_rank_note": null,
       "revenue_total": "尚未上线，无收入数据",
       "heat": 54.99,
-      "heat_rank": 32,
-      "avg_rating": 7.79
+      "heat_rank": 34,
+      "avg_rating": 7.78
     },
     {
       "id": 247,
@@ -855,8 +907,8 @@
       "chart_rank_note": "iOS 中国区游戏畅销榜未进入 TOP100（百名开外）。2026-11 iPhone 端日收入仅 3000 多美元、未入总榜；首年流水预测已由 30 亿级别下调至 10–20 亿；7 月新游首月流水榜 TOP5 首月预估均不足 1 亿。官方未公布当前 DAU/MAU。",
       "revenue_total": "光大证券预测首年流水约 50 亿元",
       "heat": 54.34,
-      "heat_rank": 33,
-      "avg_rating": 6.02
+      "heat_rank": 35,
+      "avg_rating": 6.03
     },
     {
       "id": 245,
@@ -881,8 +933,8 @@
       "chart_rank_note": null,
       "revenue_total": "iOS 畅销榜最高约第 22 位",
       "heat": 54.19,
-      "heat_rank": 34,
-      "avg_rating": 6.03
+      "heat_rank": 36,
+      "avg_rating": 6.01
     },
     {
       "id": 257,
@@ -960,7 +1012,7 @@
       "revenue_total": "上线不到半月便跌出畅销榜 200 名之外",
       "heat": null,
       "heat_rank": null,
-      "avg_rating": 6.4
+      "avg_rating": 6.39
     },
     {
       "id": 260,
@@ -1038,7 +1090,7 @@
       "revenue_total": "运营近四年停运",
       "heat": null,
       "heat_rank": null,
-      "avg_rating": 7.6
+      "avg_rating": 7.61
     },
     {
       "id": 263,
@@ -1116,33 +1168,7 @@
       "revenue_total": "首月流水超 11 亿元，2021 年国内首款首月破 10 亿新游",
       "heat": null,
       "heat_rank": null,
-      "avg_rating": 5.73
-    },
-    {
-      "id": 266,
-      "slug": "tabikaeru-cn",
-      "name": "旅行青蛙·中国之旅",
-      "name_en": "Tabi Kaeru: China Journey",
-      "cover_url": "/assets/covers/tabikaeru.svg",
-      "cover_color": "#5a7a4a",
-      "tagline": "曾刷屏朋友圈的佛系放置手游，IP授权到期谢幕",
-      "genre": "二次元,放置,养成,休闲,治愈",
-      "developer": "Hit-Point（日本研发）/ 阿里灵犀互娱引入国内",
-      "publisher_cn": "灵犀互娱",
-      "status": "terminating",
-      "launch_date": "2018-01-01",
-      "launch_date_precision": "month",
-      "reservation": null,
-      "downloads": 7630000,
-      "downloads_scope": "full",
-      "downloads_note": null,
-      "mau": null,
-      "chart_rank": null,
-      "chart_rank_note": null,
-      "revenue_total": "约 95% 收入归属日版权方，国服团队收益空间有限",
-      "heat": null,
-      "heat_rank": null,
-      "avg_rating": 8.1
+      "avg_rating": 5.71
     },
     {
       "id": 267,
@@ -1168,7 +1194,7 @@
       "revenue_total": "上线仅两个月便从榜单消失，运营周期仅约一年",
       "heat": null,
       "heat_rank": null,
-      "avg_rating": 6.43
+      "avg_rating": 6.41
     },
     {
       "id": 268,
@@ -1197,19 +1223,19 @@
       "avg_rating": 6.59
     }
   ],
-  "total": 46,
+  "total": 47,
   "stats": {
-    "total_games": 46,
-    "released": 22,
-    "upcoming": 12,
-    "terminated": 12,
+    "total_games": 47,
+    "released": 23,
+    "upcoming": 13,
+    "terminated": 11,
     "with_revenue": 45,
     "max_reservation": 50000000,
     "max_downloads": 210000000,
     "max_scale": 210000000,
     "max_scale_label": "全平台下载量",
     "max_scale_game": "火影忍者手游",
-    "avg_heat": 63.04,
-    "last_updated": "2026-12-04 02:33:31"
+    "avg_heat": 62.79,
+    "last_updated": "2026-12-05 03:01:22"
   }
 }

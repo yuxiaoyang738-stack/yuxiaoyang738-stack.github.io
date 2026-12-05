@@ -13,7 +13,7 @@
   "publisher_global": "Hit-Point",
   "platform": "iOS,Android",
   "engine": null,
-  "status": "terminating",
+  "status": "released",
   "launch_date": "2018-01-01",
   "launch_date_precision": "month",
   "reservation": null,
@@ -32,7 +32,7 @@
     "https://vgover.com/news/234569",
     "https://news.qq.com/rain/a/20261118A0DAR700"
   ],
-  "data_as_of": "2026-11-26",
+  "data_as_of": "2026-12-05",
   "milestones": [
     {
       "event_date": "2018",
@@ -57,33 +57,30 @@
       "title": "正式停止运营",
       "detail": "提供近三个月充值未消耗退款通道。",
       "sort_order": 3
+    },
+    {
+      "event_date": "2026-12-04",
+      "date_precision": "day",
+      "category": "其他",
+      "title": "官宣取消停运、继续运营",
+      "detail": "与版权方达成新合作方案，原定12月8日18时停运不再执行，全平台下载/注册/充值恢复，账号数据完整保留",
+      "sort_order": 4
     }
   ],
   "ratings": [
     {
       "platform": "TapTap",
-      "score": 7.7,
-      "raw_score": null,
+      "score": 7.8,
+      "raw_score": 7.8,
       "raw_scale": 10.0,
-      "review_count": 4,
-      "collected_at": "2026-11-27",
+      "review_count": 5798,
+      "collected_at": "2026-12-05",
       "source_url": "https://www.taptap.cn/app/84815",
-      "note": "TapTap 主站实测；好评率 50.0%（4-5 星评价占比）"
+      "note": "TapTap 官方 API 实时采集；好评率 67.3%（4-5 星评价占比）"
     }
   ],
   "revenues": [],
   "player_reviews": [
-    {
-      "sentiment": "negative",
-      "score": 1,
-      "content": "这游戏本来是个养老休闲游戏。最大的失败就是广告。正常的广告都是20秒左右自动播放。但是他的广告不一样，40秒，看完一个必须滑动进入下一个，倒计时才生效。全网最垃圾没有之一",
-      "author": "影子懒懒的",
-      "ups": 15,
-      "created_at": "2026-04-05",
-      "source": "TapTap",
-      "source_url": "https://www.taptap.cn/review/48264638",
-      "weight": 13.8
-    },
     {
       "sentiment": "negative",
       "score": 1,
@@ -94,17 +91,6 @@
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/48989151",
       "weight": 10.35
-    },
-    {
-      "sentiment": "negative",
-      "score": 1,
-      "content": "🔖运营服务：\n这破广告真的太垃圾了，自动弹窗不能取消，等弹窗结束将近一分钟的广告。而且你还不能随便划，稍微划慢了疯狂跳转，垃圾广告加速我弃游。本来游戏是可以的",
-      "author": "kylynn",
-      "ups": 7,
-      "created_at": "2026-03-25",
-      "source": "TapTap",
-      "source_url": "https://www.taptap.cn/review/48164187",
-      "weight": 6.9
     },
     {
       "sentiment": "negative",
@@ -127,6 +113,28 @@
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/22610996",
       "weight": 3.22
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "看完广告不给奖励，广告里的跳转链接必须点进，没有关闭键，玩法无聊没有活动。",
+      "author": "问天",
+      "ups": 0,
+      "created_at": "2026-08-17",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/50068628",
+      "weight": 0.9
+    },
+    {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "求扩相册，求扩相册，求扩相册，要不能把相册里的图保存下来啊，删图删的好心痛呜呜呜\n看广告也就罢了，现在开始强制性让用户下东西了，恶不恶心，就问你恶不恶心！！！",
+      "author": "蝉时雨",
+      "ups": 1,
+      "created_at": "2021-05-28",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/24801940",
+      "weight": 0.8
     },
     {
       "sentiment": "positive",
@@ -177,14 +185,22 @@
       "score": 5,
       "content": "24年十月左右开始玩的，一直到现在还在玩，特别治愈，真的像养了只小崽崽。会寄明信片，带特产和纪念品，自己会做家具……因为学业问题所以一直没怎么玩明白，直到最近看了攻略才正式步入养蛙人，之前算是散养，但蛙的自理能力很强也很乖，不需要太过照顾，收收三叶草和给蛙准备包袱就可以了。没事的时候上线看看它（可能大多数时候还没回家）就很暖心^o^",
       "author": "17",
-      "ups": 116,
+      "ups": 117,
       "created_at": "2026-01-22",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/47524229",
-      "weight": 100.91
+      "weight": 101.77
     }
   ],
   "news": [
+    {
+      "title": "反转！原定4天后停运的国服游戏《旅行青蛙》，官宣继续运营",
+      "url": "https://www.nfnews.com/content/5yppN1Beyp.html",
+      "source": "南方+",
+      "published_at": "2026-12-04",
+      "summary": "12月4日官方公告：与版权方达成新合作方案，原定12月8日18时停运不再执行，全平台下载、注册、充值恢复，账号数据完整保留",
+      "sort_order": 2
+    },
     {
       "title": "《旅行青蛙·中国之旅》官宣停运，佛系手游走完八年",
       "url": "https://vgover.com/news/234569",
@@ -194,5 +210,35 @@
       "sort_order": 1
     }
   ],
-  "heat": null
+  "heat": {
+    "heat": 60.68,
+    "rank": null,
+    "breakdown": {
+      "rating_score": 73.76,
+      "buzz_score": 48.83,
+      "revenue_score": 52.0,
+      "health_score": 70.0,
+      "momentum_score": 66.0,
+      "scale_metric": "downloads",
+      "scale_value": 7630000,
+      "scale_label": "全平台累计下载量",
+      "annual_revenue": null,
+      "chart_rank": null,
+      "chart_peak_rank": null,
+      "chart_score": 60.0,
+      "chart_label": null,
+      "keep_ratio": null,
+      "retention_score": 62.0,
+      "rating_drop": null,
+      "event_penalty": 0.0,
+      "weights": {
+        "rating": 0.24,
+        "buzz": 0.26,
+        "revenue": 0.24,
+        "health": 0.16,
+        "momentum": 0.1
+      }
+    },
+    "collected_at": "2026-12-05"
+  }
 }

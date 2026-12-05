@@ -33,7 +33,7 @@
     "https://genshin.hoyoverse.com/",
     "https://gameforcemobile.com/news/5386-genshin-impact-reportedly-returns-to-the-top-of-mobile-gacha-revenue-in-september"
   ],
-  "data_as_of": "2026-12-04",
+  "data_as_of": "2026-12-05",
   "milestones": [
     {
       "event_date": "2019-06",
@@ -66,6 +66,14 @@
       "title": "7.2 版本「坏灭肇始之时」上线",
       "detail": "新角色「米提亚」「瓦列里」登场。",
       "sort_order": 4
+    },
+    {
+      "event_date": "2026-12-04",
+      "date_precision": "day",
+      "category": "定档",
+      "title": "7.3版本「她所眷爱的世界」定档12月16日",
+      "detail": "12月4日20:00前瞻特别节目公布，版本12月16日更新，冰之女皇安娜丝塔夏与达妮卡分别上下半卡池登场",
+      "sort_order": 5
     }
   ],
   "ratings": [
@@ -84,8 +92,8 @@
       "score": 7.9,
       "raw_score": 7.9,
       "raw_scale": 10.0,
-      "review_count": 508975,
-      "collected_at": "2026-12-04",
+      "review_count": 509002,
+      "collected_at": "2026-12-05",
       "source_url": "https://www.taptap.cn/app/168332",
       "note": "TapTap 官方 API 实时采集；好评率 61.6%（4-5 星评价占比）"
     }
@@ -215,12 +223,28 @@
   ],
   "news": [
     {
+      "title": "原神7.3：比冰神卡池更该先打开的，是已经上线的《果壳里的提瓦特》",
+      "url": "https://post.m.smzdm.com/p/arzlwzz7",
+      "source": "什么值得买",
+      "published_at": "2026-12-05",
+      "summary": "7.3前瞻尾声公布已上线的纪念册《果壳里的提瓦特》，版本12月16日上线，主线第七章第七、八幕讲述旅行者与血亲重逢",
+      "sort_order": 6
+    },
+    {
       "title": "等了六年，女皇站上C位：周五前瞻前，先把原石账算清",
       "url": "https://post.smzdm.com/p/a82wnqxn",
       "source": "什么值得买",
       "published_at": "2026-12-04",
       "summary": "原神7.3前瞻12月4日20:00开播，冰之女皇海报C位，版本预计12月16日上线",
       "sort_order": 5
+    },
+    {
+      "title": "原神7.3福利盘点：兑换码加预约先拿420原石，全版本零氪约65抽",
+      "url": "https://post.m.smzdm.com/p/arzlwlgw",
+      "source": "什么值得买",
+      "published_at": "2026-12-04",
+      "summary": "7.3版本「她所眷爱的世界」前瞻特别节目12月4日20:00开启，版本12月16日更新，冰之女皇安娜丝塔夏上半卡池登场",
+      "sort_order": 7
     },
     {
       "title": "原神：7.3前瞻海报官宣！300兑换码、冰神强度最终版，前瞻12月4日开播",
@@ -284,6 +308,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   }
 }
