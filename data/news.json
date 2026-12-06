@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "title": "国产大作出海！崩铁联动堡垒之夜，刃和卡妈新皮肤",
+      "url": "https://voice.hupu.com/bbs/637700113",
+      "source": "虎扑",
+      "published_at": "2026-12-06",
+      "summary": "堡垒之夜官号官宣与《崩坏：星穹铁道》跨界联动，随39.40版本推出刃、卡芙卡专属皮肤及背饰、镐子等主题外观",
+      "sort_order": 5,
+      "game_id": 249,
+      "game_slug": "honkai-star-rail",
+      "game_name": "崩坏：星穹铁道",
+      "game_cover_url": "/assets/covers/honkai-star-rail.jpg",
+      "game_cover_color": "#5b4a8a"
+    },
+    {
+      "title": "米哈游推出《崩坏：星穹铁道》昔涟往昔的涟漪头戴式耳机，688元",
+      "url": "https://www.163.com/dy/article/LDD7OB0O0511B8LM.html",
+      "source": "网易·IT之家",
+      "published_at": "2026-12-05",
+      "summary": "米哈游上架星穹铁道昔涟定制耳机礼盒，基于水月雨羽翼Edge2打造，附赠仿珐琅金属徽章与昔涟定制语音包，售价688元",
+      "sort_order": 6,
+      "game_id": 249,
+      "game_slug": "honkai-star-rail",
+      "game_name": "崩坏：星穹铁道",
+      "game_cover_url": "/assets/covers/honkai-star-rail.jpg",
+      "game_cover_color": "#5b4a8a"
+    },
+    {
       "title": "原神7.3：比冰神卡池更该先打开的，是已经上线的《果壳里的提瓦特》",
       "url": "https://post.m.smzdm.com/p/arzlwzz7",
       "source": "什么值得买",
@@ -14,12 +40,51 @@
       "game_cover_color": "#3a6a8a"
     },
     {
+      "title": "《原神》游戏新版本12月16日上线，将与瑞幸咖啡再次联动",
+      "url": "https://news.qq.com/rain/a/20261205A0D69100",
+      "source": "腾讯新闻·南都N视频",
+      "published_at": "2026-12-05",
+      "summary": "12月4日晚7.3版本「她所眷爱的世界」前瞻播出，冰神安娜丝塔夏与达妮卡上半登场；同时官宣与瑞幸咖啡二次联动将于12月14日上线",
+      "sort_order": 8,
+      "game_id": 248,
+      "game_slug": "genshin-impact",
+      "game_name": "原神",
+      "game_cover_url": "/assets/covers/genshin-impact.jpg",
+      "game_cover_color": "#3a6a8a"
+    },
+    {
+      "title": "天美《王者荣耀世界》迎来关键时刻",
+      "url": "https://news.qq.com/rain/a/20261205A0CDB600",
+      "source": "腾讯新闻",
+      "published_at": "2026-12-05",
+      "summary": "S2「剑心不灭」取消双共鸣改单共鸣，新增12人团本「共冕之战·剑心三问」、定向重铸与装等继承，新手流程重新设计",
+      "sort_order": 12,
+      "game_id": 235,
+      "game_slug": "honor-of-kings-world",
+      "game_name": "王者荣耀世界",
+      "game_cover_url": "/assets/covers/hok-world.jpg",
+      "game_cover_color": "#2b4a6f"
+    },
+    {
       "title": "米哈游新作《星布谷地》M站评分出炉！一片好评外媒玩爽了",
       "url": "https://www.gamersky.com/news/202612/2260019.shtml",
       "source": "游民星空",
       "published_at": "2026-12-05",
       "summary": "12月4日上线的《星布谷地》媒体评测解禁，M站PC版开分80分（8篇评测），TierraGamer 91分、DayOne 90分、GameSpot 80分",
       "sort_order": 16,
+      "game_id": 232,
+      "game_slug": "petit-planet",
+      "game_name": "星布谷地",
+      "game_cover_url": "/assets/covers/petit-planet.jpg",
+      "game_cover_color": "#5a9e8f"
+    },
+    {
+      "title": "星布谷地登顶App Store！米哈游最不「米哈游」的作品：AI游戏跑通了？",
+      "url": "https://finance.sina.cn/2026-12-05/detail-inkcaxqq4687586.d.html",
+      "source": "新浪财经",
+      "published_at": "2026-12-05",
+      "summary": "《星布谷地》全球公测登顶多国App Store游戏免费榜，首个具备长期记忆的游戏内AI NPC咖啡店店主娜洛引发关注",
+      "sort_order": 19,
       "game_id": 232,
       "game_slug": "petit-planet",
       "game_name": "星布谷地",
@@ -64,71 +129,6 @@
       "game_name": "原神",
       "game_cover_url": "/assets/covers/genshin-impact.jpg",
       "game_cover_color": "#3a6a8a"
-    },
-    {
-      "title": "米哈游首款生活模拟新作《星布谷地》今日全球上线",
-      "url": "https://news.17173.com/content/12042026/100233538.shtml",
-      "source": "17173游戏网",
-      "published_at": "2026-12-04",
-      "summary": "12月4日全平台公测，PC/iOS/安卓三端互通，预约破1000万，登顶App Store多国免费榜",
-      "sort_order": 14,
-      "game_id": 232,
-      "game_slug": "petit-planet",
-      "game_name": "星布谷地",
-      "game_cover_url": "/assets/covers/petit-planet.jpg",
-      "game_cover_color": "#5a9e8f"
-    },
-    {
-      "title": "星布谷地12月4日全平台公测，米哈游首款生活模拟游戏上线",
-      "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxnvm1921028.shtml",
-      "source": "新浪财经",
-      "published_at": "2026-12-04",
-      "summary": "全平台公测同步登陆PC、iOS、安卓，18时起登录免费领十枚奇物海哨",
-      "sort_order": 15,
-      "game_id": 232,
-      "game_slug": "petit-planet",
-      "game_name": "星布谷地",
-      "game_cover_url": "/assets/covers/petit-planet.jpg",
-      "game_cover_color": "#5a9e8f"
-    },
-    {
-      "title": "让生活慢下来的魔法，还真被《星布谷地》找到了",
-      "url": "https://news.qq.com/rain/a/20261204A0CTWL00",
-      "source": "腾讯新闻",
-      "published_at": "2026-12-04",
-      "summary": "米哈游生活模拟新作12月4日全球公测，预下载后连续4天登顶iOS游戏免费榜，主打慢节奏生活模拟与居民故事",
-      "sort_order": 17,
-      "game_id": 232,
-      "game_slug": "petit-planet",
-      "game_name": "星布谷地",
-      "game_cover_url": "/assets/covers/petit-planet.jpg",
-      "game_cover_color": "#5a9e8f"
-    },
-    {
-      "title": "首日免费榜Top 1：米哈游的「成年人童话」，在星海的中心呼唤爱",
-      "url": "https://news.qq.com/rain/a/20261204A0CQZW00",
-      "source": "腾讯新闻",
-      "published_at": "2026-12-04",
-      "summary": "《星布谷地》公测首日保持iOS游戏免费榜第一、TapTap热门下载榜第一，社交平台讨论度居高不下",
-      "sort_order": 18,
-      "game_id": 232,
-      "game_slug": "petit-planet",
-      "game_name": "星布谷地",
-      "game_cover_url": "/assets/covers/petit-planet.jpg",
-      "game_cover_color": "#5a9e8f"
-    },
-    {
-      "title": "4个月后重新起步：这款腾讯大作，要当「成长型」选手",
-      "url": "https://news.qq.com/rain/a/20261203A0DO1G00",
-      "source": "腾讯新闻",
-      "published_at": "2026-12-03",
-      "summary": "王者荣耀世界S2赛季12月3日正式上线，李白美术升级、共流战斗系统重构",
-      "sort_order": 10,
-      "game_id": 235,
-      "game_slug": "honor-of-kings-world",
-      "game_name": "王者荣耀世界",
-      "game_cover_url": "/assets/covers/hok-world.jpg",
-      "game_cover_color": "#2b4a6f"
     }
   ],
   "total": 10

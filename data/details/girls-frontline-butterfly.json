@@ -32,7 +32,7 @@
     "https://business.sohu.com/a/1095425348_116000",
     "http://www.gamelook.com.cn/2026/11/607175"
   ],
-  "data_as_of": "2026-12-05",
+  "data_as_of": "2026-12-06",
   "milestones": [
     {
       "event_date": "2026-10-29",
@@ -65,10 +65,10 @@
       "score": 8.3,
       "raw_score": 8.3,
       "raw_scale": 10.0,
-      "review_count": 380,
-      "collected_at": "2026-12-05",
+      "review_count": 385,
+      "collected_at": "2026-12-06",
       "source_url": "https://www.taptap.cn/app/851753",
-      "note": "TapTap 官方 API 实时采集；好评率 74.3%（4-5 星评价占比）"
+      "note": "TapTap 官方 API 实时采集；好评率 74.4%（4-5 星评价占比）"
     }
   ],
   "revenues": [],
@@ -78,22 +78,11 @@
       "score": 2,
       "content": "少妇二赚不到米了对吗😅避雷散爆就对了，这玩意现在信誉分连个共享单车都扫不了",
       "author": "Bernka",
-      "ups": 63,
+      "ups": 64,
       "created_at": "2026-05-06",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/48609400",
-      "weight": 48.0
-    },
-    {
-      "sentiment": "negative",
-      "score": 1,
-      "content": "追放的那批人都开除了吗？不开除不玩。当然羽中也要开除才行",
-      "author": "博麗霊夢",
-      "ups": 44,
-      "created_at": "2026-07-13",
-      "source": "TapTap",
-      "source_url": "https://www.taptap.cn/review/49597387",
-      "weight": 40.5
+      "weight": 48.75
     },
     {
       "sentiment": "negative",
@@ -129,6 +118,17 @@
       "weight": 23.0
     },
     {
+      "sentiment": "negative",
+      "score": 1,
+      "content": "目前看首曝的实机演示还跟粗糙，鉴于散爆之前的种种逆天操作，说实话期望不高",
+      "author": "逃兵万敌一击脱离",
+      "ups": 17,
+      "created_at": "2026-05-14",
+      "source": "TapTap",
+      "source_url": "https://www.taptap.cn/review/48670975",
+      "weight": 13.5
+    },
+    {
       "sentiment": "positive",
       "score": 5,
       "content": "取尘白精华，去追放糟粕，基本就能成功。\n1.如果给‘’玩家自己‘’一个指挥官角色什么的，就希望能上场打的，而不是纯撩妹的花瓶。另外指挥官也要允许选性别，允许重名。否则上来就会减分。\n2.尘白就是给手机端量身定做了‘’自动瞄准‘’功能，才能活下去。但尘白的‘’进出掩体‘’没做好，要更易用才行-比如靠近掩体的闪避键也能当进出掩体。\n3.联机pve决定成败。既然不走拼枪法路线，团队分工就变得很重要。尘白缺点是联机pve辅助角色几乎没用，后期搞了些活动里才有的辅助道具，但所有人都能辅助=所有人都可有可无。别犯同样错误。\n4.地图重复利用率要高，但别只单纯加难度级。\n5.剧情随便你sao，但别夹带私货。如果不想死的话。",
@@ -144,11 +144,11 @@
       "score": 5,
       "content": "pv里雪地那段来回看了几遍，比起技能特效，我更关注持枪和移动。\n毕竟军武嘛，我还是更看重实际操作。目前PV只能看个大概，实际枪声层次、命中反馈、后坐力还得上手才知道。我个人希望普通射击能占到足够的战斗比重，不能角色技能负责输出，枪只拿来挂效果，那样有点浪费题材。换弹也值得细做，战术换弹和空仓换弹能区分最好，不同枪械不要套同一套动作。\n画面里的大型单位倒是挺适合测试这些。如果不同部位有不同的受击表现，打装甲和打薄弱处能明显感觉出来，交战过程会有意思很多。当然这只是我的期待，目前的PV还看不出那么细。等后续有连续实机了，再看看[表情_微笑][表情_微笑][表情_微笑]",
       "author": "气功十级桥牌王",
-      "ups": 86,
+      "ups": 87,
       "created_at": "2026-10-20",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/50810867",
-      "weight": 100.05
+      "weight": 101.2
     },
     {
       "sentiment": "positive",
@@ -204,7 +204,7 @@
       "health_score": 70.0,
       "momentum_score": 88.0,
       "scale_metric": "reviews",
-      "scale_value": 380,
+      "scale_value": 385,
       "scale_label": "平台评价数（规模代理）",
       "annual_revenue": null,
       "chart_rank": null,
@@ -223,6 +223,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-12-05"
+    "collected_at": "2026-12-06"
   }
 }

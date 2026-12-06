@@ -34,7 +34,7 @@
     "https://www.toutiao.com/a7714517213213950473",
     "http://www.gamelook.com.cn/2026/12/607724"
   ],
-  "data_as_of": "2026-12-05",
+  "data_as_of": "2026-12-06",
   "milestones": [
     {
       "event_date": "2026-11-30",
@@ -72,13 +72,13 @@
   "ratings": [
     {
       "platform": "TapTap",
-      "score": 8.9,
-      "raw_score": 8.9,
+      "score": 8.8,
+      "raw_score": 8.8,
       "raw_scale": 10.0,
-      "review_count": 1486,
-      "collected_at": "2026-12-05",
+      "review_count": 1494,
+      "collected_at": "2026-12-06",
       "source_url": "https://www.taptap.cn/app/792753",
-      "note": "TapTap 官方 API 实时采集；好评率 83.7%（4-5 星评价占比）"
+      "note": "TapTap 官方 API 实时采集；好评率 83.5%（4-5 星评价占比）"
     }
   ],
   "revenues": [],
@@ -88,11 +88,11 @@
       "score": 2,
       "content": "把画质做好了呀不然迟早会凉的以前的天生为王，都什么年代了？画质比你好呀玩法先放一边，先把质量做好呀步跨的太多，会垮掉的",
       "author": "男猴王帅帅",
-      "ups": 15,
+      "ups": 17,
       "created_at": "2026-12-03",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/51397978",
-      "weight": 18.4
+      "weight": 20.7
     },
     {
       "sentiment": "negative",
@@ -143,69 +143,69 @@
       "score": 4,
       "content": "开发组，我真诚的希望你千万不要做角色的数值养成系统！不然就会像dnf一样。一点挑战感都没有。真有人会喜欢dnf那种秒秒秒的感觉吗？借鉴的游戏也是有的，像空洞骑士这种的，空洞骑士这种。它的能力提高不在数值上，这样的游戏才有意思。\n第二就是界面千万不要跟逆水寒还有烟云16周那样吧，界面做的花里胡哨的要简约，像原神一样。不然的话是很破坏战斗探索的沉浸感的。\n第三就是。流派，嗯要多一点吧。这个流派不是说开局选的职业，而是在游戏内。可以自主选择的搭配。\n第四就是。最重要的是和怪物的交互。一定要做好。这一点也是像第1点一样，不要加数值。虽然原神它的养成系统也是加数值，但是其实它的养成系统挺烂的。",
       "author": "花明🌸重阳",
-      "ups": 585,
+      "ups": 607,
       "created_at": "2026-11-17",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/51178628",
-      "weight": 673.9
+      "weight": 699.2
     },
     {
       "sentiment": "positive",
       "score": 5,
       "content": "老早就拉着发小一块蹲王者归来了，以前的时候俩人一块没少吹镇魂街的剧情。现在也不在一个城市了，只能一块玩玩游戏偶尔回忆回忆从前，期待可以比较不错的组队玩法。比如我操控曹焱兵召唤许褚，朋友操控夏铃放出李轩辕，能一起配合着打BOSS。还可以设计一些副本，让人灵配合外更有人人配合。反正搞好玩点吧，小氪一点没什么问题，毕竟现在上班确实也有这个能力了。不建议搞成开放二游的那种弱单机玩法，那种，嗯，怎么说呢，种草期真的没多少上线的欲望，而且还很占内存，最后也只能落个弃坑的结果",
       "author": "ㅤㅤㅤㅤ",
-      "ups": 457,
+      "ups": 470,
       "created_at": "2026-10-12",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/50709565",
-      "weight": 526.7
+      "weight": 541.65
     },
     {
       "sentiment": "positive",
       "score": 5,
       "content": "作为镇魂街好多年的老粉，看到又上新游的时候还是有点激动的。国产漫画IP里我最喜欢就这个，罗刹街的烟火气、曹焱兵背负的过往、武神躯和一众曹魏守护灵的羁绊，每次重温都觉得热血又戳心。只可惜呀，动画没出完，电视剧也只有一部，哎。之前玩的天生为王，莫名其妙的也就关了，真的是debuff叠满了。希望这次王者归来就能一路顺遂吧，玩法我也看了，感觉打的可爽，守护灵也不再只是一个技能，能出来帮忙打，都是我想玩的，希望下测来早点",
       "author": "独角兽",
-      "ups": 241,
+      "ups": 249,
       "created_at": "2026-08-17",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/50072500",
-      "weight": 250.47
+      "weight": 258.75
     },
     {
       "sentiment": "positive",
       "score": 5,
       "content": "小时候就觉得守护灵超酷，那时候还琢磨，要是我有守护灵，该选谁..内测我是没参加到，资格感觉都是瞬间就没了，不得不说，镇魂街的热度还是一如既往。但是我也在一直跟着UP和群云玩游戏，个人认为玩法和战斗方面没有什么大的毛病，甚至还算是比较有亮点，抽卡平均50抽左右大家都有出货，也不是幸存者偏差，看样子概率是真的可以。但是画风这块，emm，毕竟今年2026年了，可能是打算走一些偏情怀的路子？这也不是不行，但是质感还得提升。最后希望下次测试能多发点资格！",
       "author": "手机用户59406610",
-      "ups": 217,
+      "ups": 228,
       "created_at": "2026-08-19",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/50097901",
-      "weight": 225.63
+      "weight": 237.01
     },
     {
       "sentiment": "positive",
       "score": 5,
       "content": "守护灵这个系统感觉还可以继续深入挖掘一下，毕竟镇魂街最大的特色就是寄灵人与守护灵之间的关系。现在实际战斗体验下来，感觉大部分时间还是主角在输出，守护灵更多像一个辅助或者技能补充。如果后续能够增加守护灵更多的登场时间，甚至让不同守护灵拥有独立的战斗机制，应该会更加符合原作设定。毕竟大家喜欢镇魂街，很大一部分原因就是喜欢那些守护灵，希望后续版本可以加强寄灵人和守护灵之间的联动，比如根据不同组合产生特殊效果，或者加入专属剧情什么的",
       "author": "道君",
-      "ups": 176,
+      "ups": 183,
       "created_at": "2026-07-24",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/49742227",
-      "weight": 183.19
+      "weight": 190.44
     }
   ],
   "news": [],
   "heat": {
-    "heat": 62.73,
+    "heat": 62.5,
     "rank": null,
     "breakdown": {
-      "rating_score": 84.57,
+      "rating_score": 83.63,
       "buzz_score": 42.45,
       "revenue_score": 47.48,
       "health_score": 70.0,
       "momentum_score": 88.0,
       "scale_metric": "reviews",
-      "scale_value": 1486,
+      "scale_value": 1494,
       "scale_label": "平台评价数（规模代理）",
       "annual_revenue": null,
       "chart_rank": null,
@@ -224,6 +224,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-12-05"
+    "collected_at": "2026-12-06"
   }
 }
