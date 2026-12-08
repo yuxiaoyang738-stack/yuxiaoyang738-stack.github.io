@@ -36,7 +36,7 @@
     "https://it.appbrain.com/app/nte-neverness-to-everness/com.hottagames.nte",
     "https://appinsider.io/app/yi-huan-6514281568"
   ],
-  "data_as_of": "2026-12-06",
+  "data_as_of": "2026-12-08",
   "milestones": [
     {
       "event_date": "2024-07-16",
@@ -117,6 +117,22 @@
       "title": "Google Play 累计安装量达 710 万",
       "detail": "第三方 AppBrain 统计；官方未公布全平台下载量。",
       "sort_order": 10
+    },
+    {
+      "event_date": "2026-12-09",
+      "date_precision": "day",
+      "category": "定档",
+      "title": "1.6版本「绯愿的终幕曲」前瞻定档12月9日19:30",
+      "detail": "官方前瞻特别节目定档，新角色妮夏、绘莉情报公开。依据：https://mp.weixin.qq.com/s?__biz=MzkwOTcyMDI5OQ==&mid=2247488568&idx=1&sn=9237af434a82991423e19465777f2be0",
+      "sort_order": 11
+    },
+    {
+      "event_date": "2026-12-03",
+      "date_precision": "day",
+      "category": "其他",
+      "title": "获 PlayStation Partner Awards 2026 持续运营游戏奖与玩家选择奖",
+      "detail": "索尼互动娱乐第32届PS合作伙伴奖揭晓，异环获持续运营游戏奖与玩家选择奖。依据：https://news.17173.com/content/12032026/200531364.shtml",
+      "sort_order": 12
     }
   ],
   "ratings": [
@@ -145,10 +161,10 @@
       "score": 7.8,
       "raw_score": 7.8,
       "raw_scale": 10.0,
-      "review_count": 86024,
-      "collected_at": "2026-12-06",
+      "review_count": 86317,
+      "collected_at": "2026-12-08",
       "source_url": "https://www.taptap.cn/app/714119",
-      "note": "TapTap 官方 API 实时采集；好评率 65.2%（4-5 星评价占比）"
+      "note": "TapTap 官方 API 实时采集；好评率 65.3%（4-5 星评价占比）"
     }
   ],
   "revenues": [
@@ -177,11 +193,11 @@
       "score": 2,
       "content": "异环的游戏设计真是一言难尽，当然这里更多指的是玩法设计。\n玩了异环半年，你让我向别人介绍这游戏的亮点，我只能抠着脚趾勉为其难的说“在dlss5加持下的风景非常nice”，其他值得恭维的点是一个没有。很难想象，一个号称都市开放世界的游戏，其游戏内容一点也不都市。可以说异环就是一款披着都市背景缝合了一堆没有深度的游戏大厅。\n在这里我想要问项目组几个问题\n你们眼里的都市开放世界游戏难道仅仅是角色能开车上街逛风景，看一堆没有智能没有自由度的npc机械式表演吗？\n还是你们认为缝合一堆4399小游戏进去就能叫都市生活了？\n什么叫都市生活，是每个人可以扮演不同的身份，在不同身份下他的生活场景是不同的，而且随着他对这个身份的扮演加深，社会对他的回应也会更加强烈。以异环目前的雏形举例来说\n①排球玩法里扮演的是排球选手，你默默无闻的菜鸟时期是平平无奇的接球发球扣球，你打到世界第一，你还是默默无闻无人认识的路边一条，你在排球场上用的依然是平平无奇没有进阶的接球发球扣球。玩法深度简直一坨，可以说这个排球选手身份的扮演，对都市沉浸体验的是0加成，根本不会对玩家在这个都市游戏里的互动有任何提升，你是菜鸟排球选手时别人不鸟你不关注你不知道你，你是世界第一的排球选手了，还是0人关注路边，这符合逻辑吗？\n②赛车玩法扮演的民间赛车选手，开着垃圾车挑战别人和开跑车挑战别人的反应竟是一模一样暂且按下不表，你赢了一堆人，变",
       "author": "猪",
-      "ups": 91,
+      "ups": 92,
       "created_at": "2026-09-24",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/50502749",
-      "weight": 78.2
+      "weight": 79.05
     },
     {
       "sentiment": "negative",
@@ -210,11 +226,11 @@
       "score": 1,
       "content": "已弃坑，没什么内容可玩，每次版本更新后剧情不到一小时就体验完了，毫无意义，给的资源少得可怜，大小月卡都氪了，都玩不起这游戏，说是没有大保底，次次都是80多抽到角色",
       "author": "国服第一的神枪手",
-      "ups": 42,
+      "ups": 43,
       "created_at": "2026-11-08",
       "source": "TapTap",
       "source_url": "https://www.taptap.cn/review/51062752",
-      "weight": 49.45
+      "weight": 50.6
     },
     {
       "sentiment": "negative",
@@ -285,6 +301,14 @@
   ],
   "news": [
     {
+      "title": "《异环》妮夏实机PV提前前瞻两天放出：这支“蜘蛛侠”演示到底确认了什么",
+      "url": "https://post.smzdm.com/p/awwmr8qm",
+      "source": "什么值得买",
+      "published_at": "2026-12-08",
+      "summary": "12月7日官方发布妮夏实机战斗演示，1.6版本「绯愿的终幕曲」前瞻定档12月9日",
+      "sort_order": 8
+    },
+    {
       "title": "异环1.5版本即刻落槌模式：10个竞拍手综合实力排行榜",
       "url": "https://news.qq.com/rain/a/20261202A08KN900",
       "source": "腾讯新闻",
@@ -346,12 +370,12 @@
     "rank": null,
     "breakdown": {
       "rating_score": 67.85,
-      "buzz_score": 54.94,
+      "buzz_score": 54.97,
       "revenue_score": 66.84,
       "health_score": 89.47,
       "momentum_score": 74.0,
       "scale_metric": "reviews",
-      "scale_value": 86024,
+      "scale_value": 86317,
       "scale_label": "平台评价数（规模代理）",
       "annual_revenue": 1944000000.0,
       "chart_rank": 97,
@@ -370,6 +394,6 @@
         "momentum": 0.1
       }
     },
-    "collected_at": "2026-12-06"
+    "collected_at": "2026-12-08"
   }
 }

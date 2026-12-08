@@ -13,7 +13,7 @@
   "publisher_global": null,
   "platform": "iOS,Android",
   "engine": null,
-  "status": "terminating",
+  "status": "terminated",
   "launch_date": "2025-09-28",
   "launch_date_precision": "day",
   "reservation": 1000000,
@@ -32,7 +32,7 @@
     "https://www.vgover.com/zh-tw/news/239524",
     "https://game.xiaomi.com/viewpoint/1018471307_1791428407558_100"
   ],
-  "data_as_of": "2026-12-06",
+  "data_as_of": "2026-12-08",
   "milestones": [
     {
       "event_date": "2022",
@@ -74,7 +74,7 @@
       "raw_score": 6.3,
       "raw_scale": 10.0,
       "review_count": 1119,
-      "collected_at": "2026-12-06",
+      "collected_at": "2026-12-08",
       "source_url": "https://www.taptap.cn/app/720947",
       "note": "TapTap 官方 API 实时采集；好评率 38.5%（4-5 星评价占比）"
     }
